@@ -1,0 +1,1602 @@
+[
+  {
+    "idx": 0,
+    "en": "However, analysts such as Morgan Stanley believe Aldi will snare around 5 per cent of the grocery market in these two states within 12 months of opening its first stores, taking sales from all existing players but mainly from independent retailers.",
+    "ref_tr": "Ancak Morgan Stanley gibi analistler Aldi'nin bu iki eyalette ilk mağazalarını açtıktan sonraki 12 ay içinde market piyasasının yaklaşık %5'ini ele geçireceğine, satışları mevcut oyuncuların ama genel olarak bapımsız perakendecilerin elinden alacağına inanıyor.",
+    "hyp_tr": "Ancak, Morgan Stanley gibi analistler Aldi'nin ilk mağazalarını açıp bu iki eyalete 12 ay içinde %5 kadar gıda pazarından pay alabileceğini ve bu satışları mevcut tüm oyunculardan, ama özellikle bağımsız perakendecilerden çekerken inandıklarını söylüyorlar.",
+    "raw_output": "Ancak, Morgan Stanley gibi analistler Aldi'nin ilk mağazalarını açıp bu iki eyalete 12 ay içinde %5 kadar gıda pazarından pay alabileceğini ve bu satışları mevcut tüm oyunculardan, ama özellikle bağımsız perakendecilerden çekerken inandıklarını söylüyorlar.",
+    "elapsed_ms": 5802
+  },
+  {
+    "idx": 1,
+    "en": "Moreover, Aksu also showed videos recorded by her fans for the first time, therefore allowing them to share the stage with her.",
+    "ref_tr": "Aksu ayrıca ilk kez hayranlarının önceden kaydettiği videolara sahnesinde yer vererek, onları sahnesine konuk etmiş oldu.",
+    "hyp_tr": "Aksu ayrıca ilk kez kendi fanlarının kaydettiği videolarını gösterdi, bu da onların onunla birlikte sahneye çıkabilmesine izin verdi.",
+    "raw_output": "Aksu ayrıca ilk kez kendi fanlarının kaydettiği videolarını gösterdi, bu da onların onunla birlikte sahneye çıkabilmesine izin verdi.",
+    "elapsed_ms": 3093
+  },
+  {
+    "idx": 2,
+    "en": "In contrast, we do not expect the gradual return of U.S. interest rates to more normal but still low levels to be the seismic shock that many seem to fear.",
+    "ref_tr": "Aksine, ABD faiz oranlarının yavaş yavaş daha normale dönmesini beklemiyoruz, ancak hala düşük olan seviyelerin çoğunun korktuğu sismik darbe olduğu görülmekte.",
+    "hyp_tr": "Karşılaştırmalı olarak, Amerikan faiz oranlarının normale dönmekte olan geri dönüş, birçok kişi tarafından gösterilen gibi sarsıcı bir etki olmayacağına inanmıyoruz.",
+    "raw_output": "Karşılaştırmalı olarak, Amerikan faiz oranlarının normale dönmekte olan geri dönüş, birçok kişi tarafından gösterilen gibi sarsıcı bir etki olmayacağına inanmıyoruz.",
+    "elapsed_ms": 3208
+  },
+  {
+    "idx": 3,
+    "en": "Killed because of the attacks by cruel fate, the corpses of 3 males were left in the Hazreti Hüseyin Mosque in Şehit Harun Boy street on January 10.",
+    "ref_tr": "10 Ocak'ta Şehit Harun Boy Mahallesi'nde Hazreti Hüseyin Camii'nde kahpe feleğin saldırıları sonucu öldürülen 3 erkek cesedi bırakıldı.",
+    "hyp_tr": "Cruel fate tarafından yapılan saldırılar nedeniyle, 10 Ocak'ta Şehit Harun Boy cadadedeki Hazreti Hüseyin camii önünde 3 erkek cadının cesetleri bırakıldı.",
+    "raw_output": "Cruel fate tarafından yapılan saldırılar nedeniyle, 10 Ocak'ta Şehit Harun Boy cadadedeki Hazreti Hüseyin camii önünde 3 erkek cadının cesetleri bırakıldı.",
+    "elapsed_ms": 3556
+  },
+  {
+    "idx": 4,
+    "en": "In addition to the love songs that touched our personal lives, Aksu performed songs about social issues related to our country and the wider world.",
+    "ref_tr": "Kişisel hayatlarımıza dokunan aşk şarkılarının yanı sıra Aksu, ülkemizi ve dünyamızı yakından ilgilendiren toplumsal konulardaki şarkılarını seslendirdi.",
+    "hyp_tr": "Aksu, kişisel hayatlarımızı etkileyen sevgi şarkıları dışında, ülkeyimiz ve geniş dünyada ilgili sosyal konular hakkında şarkılar da söyledi.",
+    "raw_output": "Aksu, kişisel hayatlarımızı etkileyen sevgi şarkıları dışında, ülkeyimiz ve geniş dünyada ilgili sosyal konular hakkında şarkılar da söyledi.",
+    "elapsed_ms": 2961
+  },
+  {
+    "idx": 5,
+    "en": "Dressed largely in white, mourners packed the route to pay their respects as the first of the dead made their final journey to Al-Moaissem cemetery.",
+    "ref_tr": "Çoğunlukla beyazlar içindeki kalabalık, ilk cenazeleri Mekke'deki Muaysım Mezarlığındaki son yolculuklarına uğurlamak üzere yolları kapadı.",
+    "hyp_tr": "Çoğu zaman beyaz giyinmiş cenazeleri ziyaret etmek üzere olan vaazları doldurdu ve Al-Moaissem heyethanesine giden yolda ilk cenazelerin son seyahatini yaptı.",
+    "raw_output": "Çoğu zaman beyaz giyinmiş cenazeleri ziyaret etmek üzere olan vaazları doldurdu ve Al-Moaissem heyethanesine giden yolda ilk cenazelerin son seyahatini yaptı.",
+    "elapsed_ms": 3872
+  },
+  {
+    "idx": 6,
+    "en": "He has also floated the idea of allowing other colleagues to take the floor on occasion, saying he had approached the Commons Speaker John Bercow to discuss the issue.",
+    "ref_tr": "Hatta zaman zaman diğer meslektaşlarının da bu kürsüye çıkmaları fikrini öne sürdü ve Avam Kamarası Sözcüsü John Bercow'a bu konuyu ele almak üzere başvurduğunu da söyledi.",
+    "hyp_tr": "O, zaman zaman diğer коллегамı микрофон açmak fikrini de serbest bırakarak, bu konuyu Kameralar Başkanı John Bercow ile tartıştığını da belirtti.",
+    "raw_output": "O, zaman zaman diğer коллегамı микрофон açmak fikrini de serbest bırakarak, bu konuyu Kameralar Başkanı John Bercow ile tartıştığını da belirtti.",
+    "elapsed_ms": 3121
+  },
+  {
+    "idx": 7,
+    "en": "Hayne posed for a photo with fans holding an Australian flag after the game and posted it to his Instagram.",
+    "ref_tr": "Hayne, oyundan sonra taraftarlarla bir Avustralya bayrağı tutarken çekilen pozu Instagram'da yayınladı.",
+    "hyp_tr": "Hayne, maçı bitirdikten sonra bir fanın Avustralya bayrağıyle fotoğraf çekmesine katıldı ve bu fotoğrafı Instagram'a yüklendi.",
+    "raw_output": "Hayne, maçı bitirdikten sonra bir fanın Avustralya bayrağıyle fotoğraf çekmesine katıldı ve bu fotoğrafı Instagram'a yüklendi.",
+    "elapsed_ms": 2471
+  },
+  {
+    "idx": 8,
+    "en": "Or, better still, if in Starbucks you see someone alone, give a smile and say hello.",
+    "ref_tr": "Veya, daha da iyisi, Starbucks'ta yalnız birini görürseniz gülümseyin ve merhaba deyin.",
+    "hyp_tr": "Ya da, Starbucks'ta yalnız birinin olduğunda, bir gülümseme yaparak merhaba diye konuşabilirsiniz.",
+    "raw_output": "Ya da, Starbucks'ta yalnız birinin olduğunda, bir gülümseme yaparak merhaba diye konuşabilirsiniz.",
+    "elapsed_ms": 2229
+  },
+  {
+    "idx": 9,
+    "en": "The Tigers posted three runs in the first two innings against the veteran right-hander, who came off the disabled list before the game after missing more than a month because of lower back inflammation.",
+    "ref_tr": "Tiger'lar sırt yanması nedeniyle bir aydan fazla zamandır sahalardan uzak kalan ve sakatlıktan yeni çıkan deneyimli sağ elli oyuncuya karşı ilk iki atışlarında üç koşu kazandılar.",
+    "hyp_tr": "Tigriler, tecrübeli sağ ellı ktutorialun oyununda oynarken daha önce bir aydan fazla süre zarfında alt vuruş varmazlarından dolayı hasta listesinden çıktığında, ilk iki inning'de üç puan kazandı.",
+    "raw_output": "Tigriler, tecrübeli sağ ellı ktutorialun oyununda oynarken daha önce bir aydan fazla süre zarfında alt vuruş varmazlarından dolayı hasta listesinden çıktığında, ilk iki inning'de üç puan kazandı.",
+    "elapsed_ms": 4253
+  },
+  {
+    "idx": 10,
+    "en": "He repeatedly answered the \"Legends of Anatolia\" issue related to his CHP party, such as, \"it is a party of non-believers\", \"it supports coups d'état\" and \"it is the party of elitists\".",
+    "ref_tr": "CHP'yle ilgili \"dinsiz partidir\", \"darbeleri destekler\", \"elitistlerin partisidir\" gibi partisiyle ilgili \"Anadolu efsanelerine\" uzun uzun yanıt verdi.",
+    "hyp_tr": "Anatolia Legenden ile ilgili CHP partisiyle ilişkili birçok soruyu tekrar cevap verdi, örneğin, \"bir inanmayanlar partisi\", \"kovalamaları destekler\" ve \"elitizm partisi\" gibi.",
+    "raw_output": "Anatolia Legenden ile ilgili CHP partisiyle ilişkili birçok soruyu tekrar cevap verdi, örneğin, \"bir inanmayanlar partisi\", \"kovalamaları destekler\" ve \"elitizm partisi\" gibi.",
+    "elapsed_ms": 4599
+  },
+  {
+    "idx": 11,
+    "en": "FedEx earnings mixed, lowers fiscal 2016 outlook",
+    "ref_tr": "FedEx'in gelirleri karışık, 2016'da mali görünüm düşecek",
+    "hyp_tr": "FedEx kazançları karışık, maliyetli 2016 görünümünü azalttı",
+    "raw_output": "FedEx kazançları karışık, maliyetli 2016 görünümünü azalttı",
+    "elapsed_ms": 1873
+  },
+  {
+    "idx": 12,
+    "en": "There is much at stake, as South Australia and Western Australia account for almost 30 per cent of Metcash's IGA store footprint and generate higher profit margins than Metcash's IGA network in the eastern states.",
+    "ref_tr": "Risk büyük, zira Güney Avustralya ve Batı Avustralya Metcash'in IGA mağaza ayak izinin neredeyse %30'unu temsil ediyor ve Metcash'in doğu eyaletlerindeki IGA ağından daha yüksek kar marjları üretiyor.",
+    "hyp_tr": "Önemli birçok şey var, çünkü Güney Australia ve Batı Australia, Metcash'in IGA mağazası kapalığının neredeyse %30'unu oluşturur ve doğu eyaletlerdeki Metcash IGA ağından yüksek kazanç margini sağlar.",
+    "raw_output": "Önemli birçok şey var, çünkü Güney Australia ve Batı Australia, Metcash'in IGA mağazası kapalığının neredeyse %30'unu oluşturur ve doğu eyaletlerdeki Metcash IGA ağından yüksek kazanç margini sağlar.",
+    "elapsed_ms": 4477
+  },
+  {
+    "idx": 13,
+    "en": "However, none of these links or limitations are discussed in the PHE report.",
+    "ref_tr": "Ancak bu bağlantıların veya kısıtlamaların hiçbiri PHE raporunda tartışılmıyor.",
+    "hyp_tr": "Ancak, PHE raporunda hiçbir bu bağlantılar veya sınırlamalar ele alınmıyor.",
+    "raw_output": "Ancak, PHE raporunda hiçbir bu bağlantılar veya sınırlamalar ele alınmıyor.",
+    "elapsed_ms": 1618
+  },
+  {
+    "idx": 14,
+    "en": "Asked by a provider of holiday childcare schemes to name his favourite kids' book, the prime minister opted for The Lorax, the 1971 environmental fable by Dr Seuss.",
+    "ref_tr": "Çocuk bakımına yönelik bir tatil programlayıcı tedarikçisi tarafından en sevdiği çocuk kitabının ne olduğu sorulduğunda başbakan The Lorax'ı, Dr. Seuss'ın 1971 çıkışlı çevre masalını seçti.",
+    "hyp_tr": "Bir tatil çocuk bakım şemasının sağlayıcısı tarafından en sevdiği çocukların kitabını adlandırmaya davet edildiğinde, cumhurbaşkanı 1971 yılında Dr. Seuss tarafından yazılan ortamsal anlatım olan The Lorax'u seçti.",
+    "raw_output": "Bir tatil çocuk bakım şemasının sağlayıcısı tarafından en sevdiği çocukların kitabını adlandırmaya davet edildiğinde, cumhurbaşkanı 1971 yılında Dr. Seuss tarafından yazılan ortamsal anlatım olan The Lorax'u seçti.",
+    "elapsed_ms": 4640
+  },
+  {
+    "idx": 15,
+    "en": "John Robinson, who works in a chain store, and his wife Lisa, who works as an assistant dermatologist, said that they will be back at work even though they are now millionaires.",
+    "ref_tr": "Bir mağaza zincirinde çalışan John Robinson ve bir dermatoloğun yanında asistan olarak çalışan eşi Lisa, artık milyoner olmalarına rağmen pazartesi günü işlerinin başında olacaklarını söylediler.",
+    "hyp_tr": "John Robinson, bir zincir mağazasında çalışan ve eşleri Lisa, derma yardımcı olarak çalışan bu adam ve kadın, şimdi milyoner olmasına rağmen işlerine geri dönecekler diyorlar.",
+    "raw_output": "John Robinson, bir zincir mağazasında çalışan ve eşleri Lisa, derma yardımcı olarak çalışan bu adam ve kadın, şimdi milyoner olmasına rağmen işlerine geri dönecekler diyorlar.",
+    "elapsed_ms": 3347
+  },
+  {
+    "idx": 16,
+    "en": "Hardy walked Mauer, the only man he faced, ahead of rookie designated hitter Miguel Sano, who ripped a two-run single to left off right-hander Drew VerHagen.",
+    "ref_tr": "Mauer, iki - koşuda sağ kanat oyuncusu Drew VerHagen'i geçen vurucu Miguel Sano'ya karşı çıkabilen tek oyuncu cesaretle ilerledi.",
+    "hyp_tr": "Hardy, Mauer adında tek karşılaştığı adamı, rookies olarak belirlenen Miguel Sano'ya karşı iki puanlı bir sol kulağa vuran iki koşul single attığının öncesine koydu.",
+    "raw_output": "Hardy, Mauer adında tek karşılaştığı adamı, rookies olarak belirlenen Miguel Sano'ya karşı iki puanlı bir sol kulağa vuran iki koşul single attığının öncesine koydu.",
+    "elapsed_ms": 3635
+  },
+  {
+    "idx": 17,
+    "en": "Representatives of media organizations from Ankara were not as eager as they were for the congresses of the AK Party.",
+    "ref_tr": "Medya kuruluşlarının Ankara temsilcileri de kurultayı takip etme konusunda AK Parti kurultaylarındaki kadar istekli değildi.",
+    "hyp_tr": "Ankara'dan medya kuruluşlarının temsilcileri, AK Parti kongresleri içinki isteklerine kadar eşit bir sevinç göstermediler.",
+    "raw_output": "Ankara'dan medya kuruluşlarının temsilcileri, AK Parti kongresleri içinki isteklerine kadar eşit bir sevinç göstermediler.",
+    "elapsed_ms": 2740
+  },
+  {
+    "idx": 18,
+    "en": "Kurdi, living in Erbil, made the following appeal: \"I call on the whole world and the satirical magazines to show respect to all the dead children.\"",
+    "ref_tr": "Erbil'de yaşan Kurdi şu çağrıyı yaptı: \"Tüm dünyaya ve mizah dergisine çağrım, ölen tüm çocuklara herkes saygı duymalı.\"",
+    "hyp_tr": "Erbil'deki Kürd, şunları dileğe çevirdi: \"Dünyanın ve satirical dergilerinin tüm ölü çocuklara saygı göstermeye çağırıyorum.\"",
+    "raw_output": "Erbil'deki Kürd, şunları dileğe çevirdi: \"Dünyanın ve satirical dergilerinin tüm ölü çocuklara saygı göstermeye çağırıyorum.\"",
+    "elapsed_ms": 3108
+  },
+  {
+    "idx": 19,
+    "en": "The idea that no one else would show that is a joke, it's ludicrous, it's obviously nonsense.",
+    "ref_tr": "Buradaki ana fikir başka kimsenin yayınlamayacağı düşüncesini temel alıyor ki bu gülünç ve açıkça saçmalık.",
+    "hyp_tr": "Diğer kimse göstermeyecek怆的想法是个笑话，太荒谬了，显然是胡说八道。",
+    "raw_output": "Diğer kimse göstermeyecek怆的想法是个笑话，太荒谬了，显然是胡说八道。",
+    "elapsed_ms": 1712
+  },
+  {
+    "idx": 20,
+    "en": "He said Lamb made the fateful 911 call sometime after that.",
+    "ref_tr": "Lamb'in vahim 911 çağrısını ise bundan kısa bir süre sonra yaptığını da belirtti.",
+    "hyp_tr": "O, Lamb'in o acil arama telefonu çağrısını o zamandan sonra yaptığından bahsetti.",
+    "raw_output": "O, Lamb'in o acil arama telefonu çağrısını o zamandan sonra yaptığından bahsetti.",
+    "elapsed_ms": 1992
+  },
+  {
+    "idx": 21,
+    "en": "Kefir is one of the most natural ways to protect babies from metabolic illnesses.",
+    "ref_tr": "Bebekleri de metabolik hastalıklardan uzak tutmanın en doğal yollarından biri de kefirdir.",
+    "hyp_tr": "Kefir, metabolik hastalıklardan bebeği korumak için en doğal yollarndan biridir.",
+    "raw_output": "Kefir, metabolik hastalıklardan bebeği korumak için en doğal yollarndan biridir.",
+    "elapsed_ms": 2086
+  },
+  {
+    "idx": 22,
+    "en": "That's not to say there won't be effects, however.",
+    "ref_tr": "Yine de etkileri olmayacak diyemeyiz.",
+    "hyp_tr": "Ancak etkiler olmayacağı dememiştim.",
+    "raw_output": "Ancak etkiler olmayacağı dememiştim.",
+    "elapsed_ms": 1082
+  },
+  {
+    "idx": 23,
+    "en": "Gümürhan talked about how he overcame this challenge as follows: \"I thought about what I could do all day long.\"",
+    "ref_tr": "Gümürhan bu zorluğu nasıl aştığını şöyle anlatıyor: \"Tüm gün boyunca ne yapabilirim diye düşündüm.",
+    "hyp_tr": "Gümürhan şu şekilde bu zorlukla başa çıkma yolunu anlattı: \"Tüm gün ne yapabileceğimi düşündüm.\"",
+    "raw_output": "Gümürhan şu şekilde bu zorlukla başa çıkma yolunu anlattı: \"Tüm gün ne yapabileceğimi düşündüm.\"",
+    "elapsed_ms": 2570
+  },
+  {
+    "idx": 24,
+    "en": "Jarryd Hayne fumbles a punt that was recovered by the Minnesota Vikings during the first quarter",
+    "ref_tr": "Jarryd Hayne, ilk çeyrekte Minnesoa Vikings'in sayı yapmasına neden oldu ve topu düşürdü",
+    "hyp_tr": "Jarryd Hayne, ilkquatton'da attığı punted topu Minnesota Vikes tarafından geri kazandırıldı",
+    "raw_output": "Jarryd Hayne, ilkquatton'da attığı punted topu Minnesota Vikes tarafından geri kazandırıldı",
+    "elapsed_ms": 1942
+  },
+  {
+    "idx": 25,
+    "en": "Views are more mixed among those not currently backing Clinton - only about a quarter would enthusiastically support her.",
+    "ref_tr": "Clinton'ı şu anda desteklemeyenler arasındaki görüşler daha da karışık - sadece çeyreği onu tutkuyla destekleyebilir.",
+    "hyp_tr": "Görüşler, Clinton'u şu an desteklemeyenler arasında daha karışık; sadece yaklaşık bir dördünde entelektüel olarak ona tamamen destek verileceği görülüyor.",
+    "raw_output": "Görüşler, Clinton'u şu an desteklemeyenler arasında daha karışık; sadece yaklaşık bir dördünde entelektüel olarak ona tamamen destek verileceği görülüyor.",
+    "elapsed_ms": 3239
+  },
+  {
+    "idx": 26,
+    "en": "He received a doctorate in education in the spring.",
+    "ref_tr": "İlkbaharda eğitim alanında doktorasını almıştı.",
+    "hyp_tr": "Oğlu eğitim alanında doktora derecesini sonbaharda aldı.",
+    "raw_output": "Oğlu eğitim alanında doktora derecesini sonbaharda aldı.",
+    "elapsed_ms": 1297
+  },
+  {
+    "idx": 27,
+    "en": "This tinpot dictator says, \"Those who benefit from the state, treat it as an enemy\".",
+    "ref_tr": "Bu diktatör bozuntusu diyor ki, \"Devletin ekmeğini yiyip devlete düşmanlık eden\".",
+    "hyp_tr": "Bu küçük şahsi diktatörü, \"Devletten faydalanmış olanlar, onu düşman olarak görmelidir.\" diyor.",
+    "raw_output": "Bu küçük şahsi diktatörü, \"Devletten faydalanmış olanlar, onu düşman olarak görmelidir.\" diyor.",
+    "elapsed_ms": 2584
+  },
+  {
+    "idx": 28,
+    "en": "The efforts of the children were featured in the exhibition set in the new building of the General Directorate of Safety.",
+    "ref_tr": "Yeni Emniyet Müdürlüğü binasına kurulan sergide öğrencilerin çalışmalarına yer verildi.",
+    "hyp_tr": "Çocukların çabaları, Genel Güvenlik Direktörluğu'nun yeni bina içinde düzenlenen sergide öne sürüldü.",
+    "raw_output": "Çocukların çabaları, Genel Güvenlik Direktörluğu'nun yeni bina içinde düzenlenen sergide öne sürüldü.",
+    "elapsed_ms": 2366
+  },
+  {
+    "idx": 29,
+    "en": "First three months of 2015 saw seven per cent increase in online sales",
+    "ref_tr": "2015 yılının ilk üç ayında internet satışlarında yüzde yedilik bir artış yaşanmıştı",
+    "hyp_tr": "2015'in ilk üç ayında çevrimiçi satışlar %7 arttı.",
+    "raw_output": "2015'in ilk üç ayında çevrimiçi satışlar %7 arttı.",
+    "elapsed_ms": 1473
+  },
+  {
+    "idx": 30,
+    "en": "We will publish your name as you provide it (unless you ask us not to) but we will never publish your mobile phone number.",
+    "ref_tr": "Adınızı bize belirttiğiniz şekilde yayınlayacak (aksini talep etmediğiniz takdirde) ancak telefon numaranızı asla yayınlamayacağız.",
+    "hyp_tr": "Adın verdiğiniz gibi yayıneceğiz (eğer size yayınlamamızı istemiyorsanız isterseniz hariç), ancak telefon numaranı hiç yayınlamayacağız.",
+    "raw_output": "Adın verdiğiniz gibi yayıneceğiz (eğer size yayınlamamızı istemiyorsanız isterseniz hariç), ancak telefon numaranı hiç yayınlamayacağız.",
+    "elapsed_ms": 3209
+  },
+  {
+    "idx": 31,
+    "en": "At the end of the hiking cycle bond yields fall immediately,\" Deutsche said.",
+    "ref_tr": "Faiz artırımı döngüsünün sonunda ise tahvil getirileri anında düşüyor,\" Deutsche dedi.",
+    "hyp_tr": "Deutsche, 'Yürüyüş yelpazesi sonunda bonde faiz oranları hemen düşecek,' dedi.",
+    "raw_output": "Deutsche, 'Yürüyüş yelpazesi sonunda bonde faiz oranları hemen düşecek,' dedi.",
+    "elapsed_ms": 2102
+  },
+  {
+    "idx": 32,
+    "en": "No medical intervention can be made for those with toothache in the district in which only people with emergencies can go to hospital.",
+    "ref_tr": "Sadece acil vakaların hastaneye gidebildiği ilçede diş ağrısı çekenler için hiçbir tıbbi müdahale yapılamıyor.",
+    "hyp_tr": "Bu ilçedeki sadece acil durumlu kişiler hastaneye gitmesine rağmen, diş ağrısı olanların herhangi bir tıbbi müdahale yapılamıyor.",
+    "raw_output": "Bu ilçedeki sadece acil durumlu kişiler hastaneye gitmesine rağmen, diş ağrısı olanların herhangi bir tıbbi müdahale yapılamıyor.",
+    "elapsed_ms": 3137
+  },
+  {
+    "idx": 33,
+    "en": "I don't see why a strokemaker cannot bat there and this left-hander has already shown he is one hell of a cricketer.",
+    "ref_tr": "Bir vurucunun neden burada atış yapamadığını anlamıyorum, üstelik bu sol tutucu zaten kriketçi olarak ne kadar iyi olduğunu gösterdi.",
+    "hyp_tr": "Neden bir strokemaker orada batmayacakmış ve bu sol elili zaten bir hırslı kriketçiyi göstermiş.",
+    "raw_output": "Neden bir strokemaker orada batmayacakmış ve bu sol elili zaten bir hırslı kriketçiyi göstermiş.",
+    "elapsed_ms": 2409
+  },
+  {
+    "idx": 34,
+    "en": "The actor (left), pictured with his son Redmond (right), has had a stressful few years.",
+    "ref_tr": "Oğlu Redmond (sağda) ile görülen aktör (solda) oldukça stresli birkaç yıl geçirdi.",
+    "hyp_tr": "Oyuncu (solda), oğlu Redmond (sağda) ile birlikte kadrede, son birkaç yıl stresli geçtiğini yaşamıştır.",
+    "raw_output": "Oyuncu (solda), oğlu Redmond (sağda) ile birlikte kadrede, son birkaç yıl stresli geçtiğini yaşamıştır.",
+    "elapsed_ms": 2786
+  },
+  {
+    "idx": 35,
+    "en": "Of course, it's still early in the election cycle.",
+    "ref_tr": "Elbette seçim döngüsünde henüz erken.",
+    "hyp_tr": "Tabii ki, seçim döngüsünün hala başlangıcındaymış.",
+    "raw_output": "Tabii ki, seçim döngüsünün hala başlangıcındaymış.",
+    "elapsed_ms": 1668
+  },
+  {
+    "idx": 36,
+    "en": "2) Revise the lessons you know,",
+    "ref_tr": "2) Bildiğiniz konuların üzerinden geçerek tekrar yapın,",
+    "hyp_tr": "2) Biliyorğunuzu gözden geçirelim,",
+    "raw_output": "2) Biliyorğunuzu gözden geçirelim,",
+    "elapsed_ms": 1088
+  },
+  {
+    "idx": 37,
+    "en": "The exaggerated characters played by this duo succeed in making the audience laugh with both their mimics and lines.",
+    "ref_tr": "İkilinin canlandırdığı karikatürize tipler; gerek mimikleri, gerek replikleriyle seyirciyi güldürmeyi başarıyor.",
+    "hyp_tr": "Bu ikili tarafından oynanan aşırı karakterler, mimikleri ve sözleriyle hem de heyecanlar çıkarmayı başaran bu ikili, izleyiciyi gülmekten başarıyor.",
+    "raw_output": "Bu ikili tarafından oynanan aşırı karakterler, mimikleri ve sözleriyle hem de heyecanlar çıkarmayı başaran bu ikili, izleyiciyi gülmekten başarıyor.",
+    "elapsed_ms": 3196
+  },
+  {
+    "idx": 38,
+    "en": "Loewe presented the fun bags it created in two sizes.",
+    "ref_tr": "Loewe, bu sezon hazırladığı eğlenceli çantaları iki boy halleriyle sundu.",
+    "hyp_tr": "Loewe, oluşturduğu eğlenceli çantaları iki boyutta sundu.",
+    "raw_output": "Loewe, oluşturduğu eğlenceli çantaları iki boyutta sundu.",
+    "elapsed_ms": 1554
+  },
+  {
+    "idx": 39,
+    "en": "Defeat to Malmo and subsequent Champions League exit was swiftly followed by losing to 10-man Aberdeen, who now sit five points clear at the top of the table.",
+    "ref_tr": "Malmö karşısında alınan yenilgi ve ardından Şampiyonlar Ligine vedanın hemen sonrasında, şimdi puan tablosunda beş puanlık farkla lider konumda olan 10 kişilik Aberdeen'a karşı kaybedilen maç takip etti.",
+    "hyp_tr": "Malmo'u mağlup olmak ve ardından Kupa Şampiyonlara Çıkış'a çıkılmak, şimdi mevkide en üstte ve beş puan önde olan 10 kişilik Aberdeen'in kaybına hızlı bir şekilde izin verdi.",
+    "raw_output": "Malmo'u mağlup olmak ve ardından Kupa Şampiyonlara Çıkış'a çıkılmak, şimdi mevkide en üstte ve beş puan önde olan 10 kişilik Aberdeen'in kaybına hızlı bir şekilde izin verdi.",
+    "elapsed_ms": 4170
+  },
+  {
+    "idx": 40,
+    "en": "Turkish authorities say that the suicide bomber who organized the Sultanahmet attack was a citizen of Syria and a member of ISIS; Thomas de Maiziere, the German Minister of Internal Affairs, stated that the attacker could not yet be identified.",
+    "ref_tr": "Türk yetkililer Sultanahmet saldırısını düzenleyen canlı bombanın Suriye vatandaşı ve IŞİD üyesi olduğunu belirtmiş, Alman İçişleri Bakanı Thomas de Maiziere ise saldırganın kimliğinin henüz tespit edilemediğini ifade etmişti.",
+    "hyp_tr": "Türk yetkililer, Sultanahmet saldırısını planlayan自杀攻击者无法触发后续内容，已中断。",
+    "raw_output": "Türk yetkililer, Sultanahmet saldırısını planlayan自杀攻击者无法触发后续内容，已中断。",
+    "elapsed_ms": 1864
+  },
+  {
+    "idx": 41,
+    "en": "The suspects were processed in the Police station, and then brought to court where they were detained in custody.",
+    "ref_tr": "Emniyetteki işlemlerinin ardından adliyeye sevk edilen zanlılar tutuklandı.",
+    "hyp_tr": "Suspectler polis stasyonunda işlemiş ve ardından mahkemeye getirilip, тама сюда не завершил предложение. Предполагается, что следующее: тама сюда",
+    "raw_output": "Suspectler polis stasyonunda işlemiş ve ardından mahkemeye getirilip, тама сюда не завершил предложение. Предполагается, что следующее: тама сюда\n\nTurkish: Suspectler polis stasyonunda işlemiş ve ardından mahkemeye getirilip, burada tutuklanarak davaya sunuldu.",
+    "elapsed_ms": 5959
+  },
+  {
+    "idx": 42,
+    "en": "Mr Corbyn told the TUC conference Labour was putting forward amendments to remove the whole idea of a cap altogether.",
+    "ref_tr": "Bay Corbyn TUC konferansında İşçi Partisi'nin üst limiti tamamen kaldırmakla ilgili yeni değişiklikler sunduğunu söyledi.",
+    "hyp_tr": "Mr Corbyn, TUC konferansına göre İşçi Parti'yi tamamen bir sınırlamanın fikrini kaldırmak üzere önerilen değişikliklerle karşı karşıya bulunduğunu söyledi.",
+    "raw_output": "Mr Corbyn, TUC konferansına göre İşçi Parti'yi tamamen bir sınırlamanın fikrini kaldırmak üzere önerilen değişikliklerle karşı karşıya bulunduğunu söyledi.",
+    "elapsed_ms": 3445
+  },
+  {
+    "idx": 43,
+    "en": "Vice Chairman of the Board of Yıldız Holding, Ali Ülker, underlined that they \"started to create a synergy in innovation\" by collaborating with laboratories in different countries, and added:",
+    "ref_tr": "Yıldız Holding Yönetim Kurulu Başkan Yardımcısı Ali Ülker de, farklı ülkelerdeki laboratuvarlar ile işbirliği yaparak \"inovasyonda sinerji oluşturmaya başladık\"larını vurguladı ve ekledi:",
+    "hyp_tr": "Yıldız Holding Yönetim Kurulu'nunVICE Şekipti Ali Ülker, laboratuvarlarla farklı ülkelerde işbirliği yaparak \"innovasyon alanında bir sinerji oluşturmayı başardık\" diye vurguladı ve ekledi:",
+    "raw_output": "Yıldız Holding Yönetim Kurulu'nunVICE Şekipti Ali Ülker, laboratuvarlarla farklı ülkelerde işbirliği yaparak \"innovasyon alanında bir sinerji oluşturmayı başardık\" diye vurguladı ve ekledi:",
+    "elapsed_ms": 4417
+  },
+  {
+    "idx": 44,
+    "en": "In the quarter that ended Aug. 31, FedEx earned $692 million, up 6 percent from a year earlier.",
+    "ref_tr": "31 Ağustos'ta sona eren üç aylık süre zarfında FedEx gelirini önceki yıla göre %6 arttırarak 692 milyon $ kazandı.",
+    "hyp_tr": "Aug. 31 sonunda sona eren çeyrekte, FedEx bir önceki yılın aynı dönemine göre yüzde 6'lık artışla 692 milyon dolar kazandı.",
+    "raw_output": "Aug. 31 sonunda sona eren çeyrekte, FedEx bir önceki yılın aynı dönemine göre yüzde 6'lık artışla 692 milyon dolar kazandı.",
+    "elapsed_ms": 3366
+  },
+  {
+    "idx": 45,
+    "en": "Hewlett-Packard expects to cut 25,000 to 30,000 jobs as part of its restructuring and cost-saving efforts at it enterprise services business.",
+    "ref_tr": "Hewlett-Packard, kurumsal hizmet işlerinde yeniden yapılanma ve masraf azaltma çabaları doğrultusunda 25.000 ile 30.000 işe son verecek.",
+    "hyp_tr": "Hewlett-Packard, yapılandırmalar ve maliyet azaltma çabaları kapsamında enterpris hizmetleri işi 25.000 ila 30.000 personeli kısaltmayı bekliyor.",
+    "raw_output": "Hewlett-Packard, yapılandırmalar ve maliyet azaltma çabaları kapsamında enterpris hizmetleri işi 25.000 ila 30.000 personeli kısaltmayı bekliyor.",
+    "elapsed_ms": 3762
+  },
+  {
+    "idx": 46,
+    "en": "Derek McInnes admits his Aberdeen side had to cling on desperately against Hamilton Accies to see out a seventh successive league win that moved them five points clear of Celtic at the top of the table thanks to Adam Rooney's first-half penalty.",
+    "ref_tr": "Derek Mclness, Aberdeen takımının Adam Rooney'in ilk yarıdaki penaltısı sayesinde ligde onları puan cetvelinde Celtic'in beş puan üzerinde zirveye taşıyan üst üste yedinci galibiyetlerini görmek için Hamilton Accies karşısında umutsuzca tutunmak zorunda olduklarını itiraf ediyor.",
+    "hyp_tr": "Derek McInnes, Aberdeen takımının Hamilton Accies'e karşı son altı lig maçını kazanmak için acizlikla tutulup durmaya zorlandığını kabul ediyor ve bu başarının Adam Rooney'un ilk yarı penaltı sayesinde kupadaki rakiplerini beş puan öne geçirmiş olduğunu söylüyor.",
+    "raw_output": "Derek McInnes, Aberdeen takımının Hamilton Accies'e karşı son altı lig maçını kazanmak için acizlikla tutulup durmaya zorlandığını kabul ediyor ve bu başarının Adam Rooney'un ilk yarı penaltı sayesinde kupadaki rakiplerini beş puan öne geçirmiş olduğunu söylüyor.",
+    "elapsed_ms": 5445
+  },
+  {
+    "idx": 47,
+    "en": "But Adriana Lima also impressed me with her beauty...",
+    "ref_tr": "Ama Adriana Lima da güzelliğiyle beni çok etkilemişti..",
+    "hyp_tr": "Ancak Adriana Lima'nın güzelliğiyle da beni etkiledi...",
+    "raw_output": "Ancak Adriana Lima'nın güzelliğiyle da beni etkiledi...",
+    "elapsed_ms": 1555
+  },
+  {
+    "idx": 48,
+    "en": "Artists always pride themselves on their fan numbers and how their fans affect them.",
+    "ref_tr": "Sanatçılar hayran sayılarıyla, onları ne derece etkilediğiyle övünüp durur.",
+    "hyp_tr": "Sanatçılar her zaman oyuncaklarının sayılarını ve oyuncakları nasıl etkilediğini üstünlük olarak gösterirler.",
+    "raw_output": "Sanatçılar her zaman oyuncaklarının sayılarını ve oyuncakları nasıl etkilediğini üstünlük olarak gösterirler.",
+    "elapsed_ms": 2357
+  },
+  {
+    "idx": 49,
+    "en": "There was a first in this year's awards, in which 49 people were nominated among the women who left their mark in 2015 in 10 categories with the collaboration of Avon and Elele Magazine .",
+    "ref_tr": "Avon ve Elele Dergisi işbirliği ile 2015'e damgasını vuran kadınların 10 kategoride 49 ismin aday gösterildiği ödüllerde bu yıl bir ilk de yaşandı.",
+    "hyp_tr": "Bu yılki ödüllerde, 2015 yılında 10 kategoriyle Avon ve Elele Dergi'nin ortaklaşa işbirliği yapmasıyla izin veren ve 2015 yılında izin veren 10 kategoriyle Avon ve Elele Dergi'nin ortaklaşa işbirliği yapmasıyla izin veren ve 49 kadın aday olma arasında ilk oldu.",
+    "raw_output": "Bu yılki ödüllerde, 2015 yılında 10 kategoriyle Avon ve Elele Dergi'nin ortaklaşa işbirliği yapmasıyla izin veren ve 2015 yılında izin veren 10 kategoriyle Avon ve Elele Dergi'nin ortaklaşa işbirliği yapmasıyla izin veren ve 49 kadın aday olma arasında ilk oldu.",
+    "elapsed_ms": 6680
+  },
+  {
+    "idx": 50,
+    "en": "Wenger accepts the potential of a vicious circle but Arsenal believe that an improvement in their injury record during last season will continue.",
+    "ref_tr": "Wenger bir kısır döngü potansiyelini kabul ediyor ama Arsenal geçen sezondaki sakatlık rekorunda iyileşmenin süreceğine inanıyor.",
+    "hyp_tr": "Wenger, kötü bir döngünün potansiyeline karşı açık olmakta ancak Arsenal, geçen sezonun hastalık kaybı rekorlarında bir iyileşmenin devam edeceği konusunda inanmaktadır.",
+    "raw_output": "Wenger, kötü bir döngünün potansiyeline karşı açık olmakta ancak Arsenal, geçen sezonun hastalık kaybı rekorlarında bir iyileşmenin devam edeceği konusunda inanmaktadır.",
+    "elapsed_ms": 3443
+  },
+  {
+    "idx": 51,
+    "en": "Hughes was charged with three runs on six hits and a walk with four strikeouts.",
+    "ref_tr": "Hughes altı vuruşta üç koşu ve dört isabetsiz vuruş için suçlandı.",
+    "hyp_tr": "Hughes, üç koşu altı vuruş ve dört kalkışla bir pasla karşı karşıya kondu.",
+    "raw_output": "Hughes, üç koşu altı vuruş ve dört kalkışla bir pasla karşı karşıya kondu.",
+    "elapsed_ms": 1982
+  },
+  {
+    "idx": 52,
+    "en": "There are parts of what they say we do not agree with, but people should be able to offer their opinions freely.",
+    "ref_tr": "Bizim de katılmadığımız yönleri var, ama insanlar düşüncelerini özgürce dile getirebilmeli.",
+    "hyp_tr": "Onlar hakkında söylediklerinde benimizle aynı fikir olmayan bazı kısımlar var, ancak insanlar kendi düşüncelerini serbestçe sunabileceklerini düşünmelidir.",
+    "raw_output": "Onlar hakkında söylediklerinde benimizle aynı fikir olmayan bazı kısımlar var, ancak insanlar kendi düşüncelerini serbestçe sunabileceklerini düşünmelidir.",
+    "elapsed_ms": 3306
+  },
+  {
+    "idx": 53,
+    "en": "He was married and had three young children.",
+    "ref_tr": "O evliydi ve üç genç çocuğu vardı.",
+    "hyp_tr": "O evliydi ve üç küçük çocukları vardı.",
+    "raw_output": "O evliydi ve üç küçük çocukları vardı.",
+    "elapsed_ms": 1031
+  },
+  {
+    "idx": 54,
+    "en": "He said some kids are drinking sanitizer intentionally, while some do it to impress their friends or on a social-media dare.",
+    "ref_tr": "Bazı çocukların el antiseptiklerini bilerek içtiklerini, kiminin ise arkadaşlarını etkilemek veya bir sosyal medya iddialaşmasında bunu yaptıklarını söyledi.",
+    "hyp_tr": "Diyeceklerine göre bazı çocuklar kendi istekleriyle temizleyici içiyor, bazıları ise arkadaşlarına tatmin etmek veya sosyal medya'da bir zorluk yapmak için yapıyor.",
+    "raw_output": "Diyeceklerine göre bazı çocuklar kendi istekleriyle temizleyici içiyor, bazıları ise arkadaşlarına tatmin etmek veya sosyal medya'da bir zorluk yapmak için yapıyor.",
+    "elapsed_ms": 3373
+  },
+  {
+    "idx": 55,
+    "en": "They have started to prepare for the match against Mersin İdmanyurdu to be played in the Başakşehir Stadium on the 18th week of the league.",
+    "ref_tr": "18. haftada, yarın Başakşehir Stadı'nda oynayacağı Mersin İdman Yurdu maçının hazırlıklarına başladı.",
+    "hyp_tr": "Basaksehir Stadyumu'nda oynamak üzere Mersin İdmanyurdu ile oyun准备未完，等待更多文本。",
+    "raw_output": "Basaksehir Stadyumu'nda oynamak üzere Mersin İdmanyurdu ile oyun准备未完，等待更多文本。",
+    "elapsed_ms": 2352
+  },
+  {
+    "idx": 56,
+    "en": "Supreme Court Judge Peter Flanagan was concerned Maksimovic was a flight risk.",
+    "ref_tr": "Yüce Divan Hakimi Peter Flanagan Maksimovic'in bir kaçma riski olduğundan endişelendi.",
+    "hyp_tr": "Supreme Court Jüriyeti Üyesi Peter Flanagan, Maksimovic'un uçuş riski olduğuna endişe duydular.",
+    "raw_output": "Supreme Court Jüriyeti Üyesi Peter Flanagan, Maksimovic'un uçuş riski olduğuna endişe duydular.",
+    "elapsed_ms": 2318
+  },
+  {
+    "idx": 57,
+    "en": "Thanks to its calcium and magnesium content, it creates the basis for a healthy nervous system.",
+    "ref_tr": "Kalsiyum ve magnezyum içeriği sayesinde sağlıklı bir sinir sisteminin temelini oluşturur.",
+    "hyp_tr": "İyon ve magnesyum içeriği sayesinde sağlıklı bir nöro sisteminin temeli oluşturulur.",
+    "raw_output": "İyon ve magnesyum içeriği sayesinde sağlıklı bir nöro sisteminin temeli oluşturulur.",
+    "elapsed_ms": 1769
+  },
+  {
+    "idx": 58,
+    "en": "With Real Madrid and Shakhtar Donetsk also in Group A, Paris needed a strong start against the Swedish champions as they target not just qualification for the knockout rounds but an improvement on their runs to the quarter-finals in each of the last three campaigns.",
+    "ref_tr": "A Grubunda Real Madrid ve Shakhtar Donetsk'le beraber bulunan Paris'in İsveç şampiyonu karşısında güçlü bir başlangıç yapmaya ihtiyacı vardı, sadece eleme gruplarından çıkmak için değil son üç şampiyonadaki çeyrek final performanslarında iyileşme sağlamak için de buna ihtiyaç duyuyorlardı.",
+    "hyp_tr": "Real Madrid ve Shakhtar Donetsk da Grup A'da oynadığı için, Paris Suedi şampiyonlarının karşılaştığı güçlü bir başlangıç yapması gerekiyordu çünkü hedeflerinin sadece kalsız sezonu için değil, son üç kampanyada her seferinde kupa-finallerine kadar ilerlemelerinden daha fazlasını kapsadığını hedefliyorlardı.",
+    "raw_output": "Real Madrid ve Shakhtar Donetsk da Grup A'da oynadığı için, Paris Suedi şampiyonlarının karşılaştığı güçlü bir başlangıç yapması gerekiyordu çünkü hedeflerinin sadece kalsız sezonu için değil, son üç kampanyada her seferinde kupa-finallerine kadar ilerlemelerinden daha fazlasını kapsadığını hedefliyorlardı.",
+    "elapsed_ms": 6573
+  },
+  {
+    "idx": 59,
+    "en": "Woman of the year is Esra Erol, Inspiring person of the year is Barış Arduç - Aktüel Magazine News, Latest Magazine News",
+    "ref_tr": "Yılın kadını Esra Erol ilham vereni Barış Arduç-Aktüel Magazin Haberleri, Son Dakika Magazin Haberleri",
+    "hyp_tr": "Yılın Kadını Esra Erol, Yılın İspirationu Barış Arduç - Aktüel Dergi Haberi, Son Dergi Haberi",
+    "raw_output": "Yılın Kadını Esra Erol, Yılın İspirationu Barış Arduç - Aktüel Dergi Haberi, Son Dergi Haberi",
+    "elapsed_ms": 2638
+  },
+  {
+    "idx": 60,
+    "en": "Not being able to cover the costs of food and medicine, most of the residents left.",
+    "ref_tr": "Gıda ve ilaç ihtiyacını gideremeyen çoğu vatandaş göç etti.",
+    "hyp_tr": "Yemek ve ilaç maliyetlerini karşılamaya imkân bulamayan大多数人似乎并不理解这个翻译，因为“大多数人”是中文表达，而不是土耳其语。正确的翻译应该是：",
+    "raw_output": "Yemek ve ilaç maliyetlerini karşılamaya imkân bulamayan大多数人似乎并不理解这个翻译，因为“大多数人”是中文表达，而不是土耳其语。正确的翻译应该是：\n\nTurkish: Yemek ve ilaç maliyetlerini karşılamaya imkân bulamayan çoğu mağaralı dışarı kaçtı.",
+    "elapsed_ms": 5127
+  },
+  {
+    "idx": 61,
+    "en": "With the idea, \"wrestling, one of our ancestor sports, is not well known\", for example, he brought together 6 directors and wanted to create a documentary project.",
+    "ref_tr": "\"Örneğin, ata sporlarımızdan güreş ne yazık ki pek bilinmiyor.\" düşüncesiyle 6 yönetmenle bir araya gelip bir belgesel projesi hazırlamak ister.",
+    "hyp_tr": "İdeye göre, \"çıraklık, kökçemizden gelişen bir spor ancak iyi bilinmemektedir\", onun 6 yönetmeni birirtti ve bir belgesel projesi oluşturmak isteddi.",
+    "raw_output": "İdeye göre, \"çıraklık, kökçemizden gelişen bir spor ancak iyi bilinmemektedir\", onun 6 yönetmeni birirtti ve bir belgesel projesi oluşturmak isteddi.",
+    "elapsed_ms": 3994
+  },
+  {
+    "idx": 62,
+    "en": "He has asked me to be one of four official witnesses to his death.",
+    "ref_tr": "Kendisi benim onun ölümünün dört resmi şahidinden biri olmamı istedi.",
+    "hyp_tr": "O, ölümünün dört resmi tanıklarından biri olmamı istedi.",
+    "raw_output": "O, ölümünün dört resmi tanıklarından biri olmamı istedi.",
+    "elapsed_ms": 1537
+  },
+  {
+    "idx": 63,
+    "en": "Movement for Democratic Change (MDC) chief whip Innocent Gonese said seven opposition politicians received text messages on their mobile phones warning them not to disrupt Nr Mugabe's address.",
+    "ref_tr": "Demokratik Değişim Hareketi (MDC) lideri Innocent Gonese, yedi muhalefet siyasetçisinin, Bay Mugabe'nin konuşması sırasında kendisini rahatsız etmemeleri için cep telefonlarına mesaj geldiğini açıkladı.",
+    "hyp_tr": "Muhalefet politikacıları Nr Mugabe'nin hitabını bozmayacaklarını uyarmak üzere mobil telefonlarındaSMS mesajları alan İncognito Gonese, Muhalefet'in baş şefi olarak diye belirtildi.",
+    "raw_output": "Muhalefet politikacıları Nr Mugabe'nin hitabını bozmayacaklarını uyarmak üzere mobil telefonlarındaSMS mesajları alan İncognito Gonese, Muhalefet'in baş şefi olarak diye belirtildi.",
+    "elapsed_ms": 3993
+  },
+  {
+    "idx": 64,
+    "en": "In Ouagadougou, the capital of the West African Country Burkina Faso, at least 23 people were killed and 33 people injured in gun and bomb attacks organized in a hotel that is popular among foreigners, and in the cafeteria next to it.",
+    "ref_tr": "Batı Afrika ülkesi Burkina Faso'nun başkenti Ouagadougou'da, yabancılar arasında popüler olan bir otel ve yanındaki kafeteryaya düzenlenen bombalı ve silahlı saldırıda en az 23 kişi öldü, 33 kişi de yaralandı.",
+    "hyp_tr": "Ouagadougou'da, Batı Afrika Ülkesi Burkina Faso'nun başkenti olarak, yabancılar arasında popüler olan bir otelden düzenlenmiş tüfek ve bomba saldırıları sonucunda en az 23 kişi öldü ve 33 kişi yaralandı ve otelin yakınındaki kafe da dahil olmak üzere saldırılar düzenlenmiştir.",
+    "raw_output": "Ouagadougou'da, Batı Afrika Ülkesi Burkina Faso'nun başkenti olarak, yabancılar arasında popüler olan bir otelden düzenlenmiş tüfek ve bomba saldırıları sonucunda en az 23 kişi öldü ve 33 kişi yaralandı ve otelin yakınındaki kafe da dahil olmak üzere saldırılar düzenlenmiştir.",
+    "elapsed_ms": 6029
+  },
+  {
+    "idx": 65,
+    "en": "A woman named Viola Colombo, living in Venice, Italy, won the right to convert 15 million lira to euro when she found it in an old box she bought on e-Bay, an online auction website.",
+    "ref_tr": "İtalya'nın Venedik kentinde yaşayan Viola Colombo isimli kadın, internetteki açık artırma sitesi e-Bay'dan aldığı eski bir sandıkta bulduğu 15 milyon lireti euroya çevirme hakkı kazandı.",
+    "hyp_tr": "İtalya'nın Venecia kentinde yaşayan bir kadın Viola Colombo, eBay'dan aldığı eski bir kutudaki 15 milyon lireyi euroya dönüştürme hakkı kazandı.",
+    "raw_output": "İtalya'nın Venecia kentinde yaşayan bir kadın Viola Colombo, eBay'dan aldığı eski bir kutudaki 15 milyon lireyi euroya dönüştürme hakkı kazandı.",
+    "elapsed_ms": 3443
+  },
+  {
+    "idx": 66,
+    "en": "I love the remaining girls equally - it's a tie between Snezana and Lana.",
+    "ref_tr": "\"Diğer kızları eşit derecede seviyorum - Snezana ve Lana eşitler.\"",
+    "hyp_tr": "Kalan kızlara eşit sevgi gösteriyorum - Snezana ve Lana arasında berabere.",
+    "raw_output": "Kalan kızlara eşit sevgi gösteriyorum - Snezana ve Lana arasında berabere.",
+    "elapsed_ms": 1766
+  },
+  {
+    "idx": 67,
+    "en": "Bellamy also pointed out the Storm and Roosters game was a higher scoring contest than the Broncos and Cowboys game.",
+    "ref_tr": "Bellamy aynı zamanda Storm ve Roosters maçının Broncos ve Cowboys maçına göre daha yüksek skora sahip olduğunu işaret etti.",
+    "hyp_tr": "Bellamy ayrıca Storm ve Roosters oyununun Broncos ve Cowboys oyunundan daha yüksek skorlu bir maçı olduğunu vurgu yapmış.",
+    "raw_output": "Bellamy ayrıca Storm ve Roosters oyununun Broncos ve Cowboys oyunundan daha yüksek skorlu bir maçı olduğunu vurgu yapmış.",
+    "elapsed_ms": 2399
+  },
+  {
+    "idx": 68,
+    "en": "Some are worried that Trump's bombast will drive crucial Hispanic voters away from the Republican Party and damage rebranding efforts.",
+    "ref_tr": "Bazıları Trump'ın çok konuşmasının önemli Hispanik seçmenleri Cumhuriyetçi Parti'den uzaklaştırdığını ve yeniden markalaşma çabalarına hasar vereceğini düşünüyor.",
+    "hyp_tr": "Bazılar, Trump'un bombastıcılığı, kritik Hispalı seçmenleri Milletçi Partiden uzaklaştırmayı ve yeniden marka oluşturma çabalarını zarar vermesine neden olacağını endişeleşiyor.",
+    "raw_output": "Bazılar, Trump'un bombastıcılığı, kritik Hispalı seçmenleri Milletçi Partiden uzaklaştırmayı ve yeniden marka oluşturma çabalarını zarar vermesine neden olacağını endişeleşiyor.",
+    "elapsed_ms": 4139
+  },
+  {
+    "idx": 69,
+    "en": "In the meantime, details were revealed for the official offer from River Plate for Jose Sosa, the Argentinian player for the White-Blacks.",
+    "ref_tr": "Bu arada Siyah-Beyazlıların Arjantinli oyuncusu Jose Sosa'ya, River Plate'den gelen resmî teklifin detayları ortaya çıktı.",
+    "hyp_tr": "Bu arada, River Plate'in Jose Sosa'ya resmi teklifindeki ayrıntılar ortaya kondu, Sosa White-Blacks'ın bir Arjantinli oyuncusu.",
+    "raw_output": "Bu arada, River Plate'in Jose Sosa'ya resmi teklifindeki ayrıntılar ortaya kondu, Sosa White-Blacks'ın bir Arjantinli oyuncusu.",
+    "elapsed_ms": 3317
+  },
+  {
+    "idx": 70,
+    "en": "One guy in my student halls had a policy that if a door wasn't locked he was invited in.",
+    "ref_tr": "Öğrenci yurdundaki bir arkadaş, eğer kapı kilitli değilse içeriye davetli olduğu gibi bir politika edinmişti.",
+    "hyp_tr": "Öğrenci konaklarındaki bir adam, kapının不上报",
+    "raw_output": "Öğrenci konaklarındaki bir adam, kapının不上报",
+    "elapsed_ms": 1227
+  },
+  {
+    "idx": 71,
+    "en": "\"At this point, members began to hide paraphernalia and basically put the fraternity's well-being over that of Michael Deng's,\" Chief Wagner said.",
+    "ref_tr": "Komiser Wagner, bu noktada üyeler kişisel eşyaları saklamaya başlayıp kardeşliğin iyiliğini Michael Deng'ten öne koydular, dedi.",
+    "hyp_tr": "\"Bu noktada, üyeleri parafernaliyleri gizlemeye başladı ve temel olarak fraternitinin iyiliğini Mikaell Deng'in iyiliğinden üstünlük verdi,\" Wagner başkanı söyledi.",
+    "raw_output": "\"Bu noktada, üyeleri parafernaliyleri gizlemeye başladı ve temel olarak fraternitinin iyiliğini Mikaell Deng'in iyiliğinden üstünlük verdi,\" Wagner başkanı söyledi.",
+    "elapsed_ms": 3447
+  },
+  {
+    "idx": 72,
+    "en": "I agreed because I thought it was a good way of telling the full story about the death penalty.",
+    "ref_tr": "Kabul ettim çünkü bunun bir ölüm cezası hakkında tüm hikayeyi anlatmanın iyi bir yolu olduğunu düşündüm.",
+    "hyp_tr": "Ben ona katıldım çünkü tam ölüma ilişkin hikayeyi anlatmanın bir yolu olduğunu düşündüm.",
+    "raw_output": "Ben ona katıldım çünkü tam ölüma ilişkin hikayeyi anlatmanın bir yolu olduğunu düşündüm.",
+    "elapsed_ms": 2087
+  },
+  {
+    "idx": 73,
+    "en": "Doctors will check it again tomorrow.",
+    "ref_tr": "Yarın da doktorlar tekrardan bakacaklar.",
+    "hyp_tr": "Doktorlar-yarın tekrar kontrol yapacaklar.",
+    "raw_output": "Doktorlar-yarın tekrar kontrol yapacaklar.",
+    "elapsed_ms": 1581
+  },
+  {
+    "idx": 74,
+    "en": "We thought that \"he has gotten old now, so he talks about death\", but he was aware of everything.",
+    "ref_tr": "Biz \"Yaşlandı artık, ölümden falan söz ediyor\" diye düşünüyorduk, o her şeyin farkındaydı.",
+    "hyp_tr": "\"Şimdi o yaşlandığını düşünüyoruz ve ölmeyi konuşuyormuş gibi geliyordu, ama her şeyi fark ediyordu.\"",
+    "raw_output": "\"Şimdi o yaşlandığını düşünüyoruz ve ölmeyi konuşuyormuş gibi geliyordu, ama her şeyi fark ediyordu.\"",
+    "elapsed_ms": 2887
+  },
+  {
+    "idx": 75,
+    "en": "The sound waves make these ion channels open up and activate the cells they are attached to, according to a report in Nature Communications.",
+    "ref_tr": "Nature Communications'da yayınlanan bir rapora göre, ses dalgaları bu iyon kanallarının açılmasını ve bağlı oldukları hücreleri aktive etmelerini sağlıyor.",
+    "hyp_tr": "Nature Communications'de bir rapora göre, ses dalga these iyon kanallarını açıp bağlı olan hücreleri aktive ediyor.",
+    "raw_output": "Nature Communications'de bir rapora göre, ses dalga these iyon kanallarını açıp bağlı olan hücreleri aktive ediyor.",
+    "elapsed_ms": 2721
+  },
+  {
+    "idx": 76,
+    "en": "ISIS clashed with opponents; our police station was hit",
+    "ref_tr": "IŞİD'le muhalifler çatıştı karakolumuz vuruldu",
+    "hyp_tr": "ISIS ile rakiplerine çatışti; polis stajimizi vuruldu",
+    "raw_output": "ISIS ile rakiplerine çatışti; polis stajimizi vuruldu",
+    "elapsed_ms": 1578
+  },
+  {
+    "idx": 77,
+    "en": "The couple said, \"After all, we have no guarantees of our tomorrow\".",
+    "ref_tr": "Çift, \"Ne de olsa yarınımızın garantisi yok\" dedi.",
+    "hyp_tr": "Çift, \"Sonuç olarak, yarının hiçbir garantiğimize sahip olmuyoruz\" dedi.",
+    "raw_output": "Çift, \"Sonuç olarak, yarının hiçbir garantiğimize sahip olmuyoruz\" dedi.",
+    "elapsed_ms": 2088
+  },
+  {
+    "idx": 78,
+    "en": "As much as the money is a wonderful prize and life changing, he does get the great gratification.",
+    "ref_tr": "Para harika bir ödül olsa da ve hayat değiştirse de o da büyük bir ikramiye kazandı.",
+    "hyp_tr": "Para kadar çok güzel bir ödüldür ve hayat değiştiren, onun büyük memnuniyetini elde eder.",
+    "raw_output": "Para kadar çok güzel bir ödüldür ve hayat değiştiren, onun büyük memnuniyetini elde eder.",
+    "elapsed_ms": 2101
+  },
+  {
+    "idx": 79,
+    "en": "In the medical therapy group, however, it remained steady at about 8 percent.",
+    "ref_tr": "Tıbbi tedavi gören grupta ise yüzde 8 civarında sabit kalmıştır.",
+    "hyp_tr": "İn hastalık tedavisi grubunda, ancak yaklaşık 8 процента осталось без изменения. (Note: The term \"percent\" is kept as is, but for a more natural Turkish expression, you might say \"yüzde 8'lik bir oranda\".)",
+    "raw_output": "İn hastalık tedavisi grubunda, ancak yaklaşık 8 процента осталось без изменения. (Note: The term \"percent\" is kept as is, but for a more natural Turkish expression, you might say \"yüzde 8'lik bir oranda\".)",
+    "elapsed_ms": 4231
+  },
+  {
+    "idx": 80,
+    "en": "Majorities see Clinton, Sanders and Biden as honest and trustworthy and as having strong leadership qualities.",
+    "ref_tr": "Çoğunluk Clinton, Sanders ve Biden'ı dürüst ve güvenilir, ayrıca güçlü liderlik vasıflarına sahip kişiler olarak görüyor.",
+    "hyp_tr": "Ciddi sayılar Clinton'u, Sanders'u ve Biden'i dürüst ve güvenilir olarak ve güçlü liderlik özellikelerine sahip olarak görüyor.",
+    "raw_output": "Ciddi sayılar Clinton'u, Sanders'u ve Biden'i dürüst ve güvenilir olarak ve güçlü liderlik özellikelerine sahip olarak görüyor.",
+    "elapsed_ms": 2475
+  },
+  {
+    "idx": 81,
+    "en": "The committee formed within the Ministry of Economic Development for Russia with other related ministries will determine which services and goods of Turkish origin will be included in this category.",
+    "ref_tr": "Bu kategoriye hangi Türk menşeli mal ve hizmetin dahil edileceği ise Rusya Ekonomik Kalkınma Bakanlığı bünyesinde diğer ilgili bakanlıklarla ortaklaşa kurulacak karma komisyon belirleyecek.",
+    "hyp_tr": "Ekonomi Kalkınma Bakanlığı ve diğer ilgili bakanlıklarda Rusya için kurulan komite, hangi Türk orijinli hizmetler ve mallar bu kategoride yer alacağına karar verecek.",
+    "raw_output": "Ekonomi Kalkınma Bakanlığı ve diğer ilgili bakanlıklarda Rusya için kurulan komite, hangi Türk orijinli hizmetler ve mallar bu kategoride yer alacağına karar verecek.",
+    "elapsed_ms": 3769
+  },
+  {
+    "idx": 82,
+    "en": "Weight loss operations, or bariatric surgery, use various methods to shrink the size of the stomach.",
+    "ref_tr": "Kilo kaybı ameliyatları, diğer adıyla bariatrik cerrahi, mide çapını küçültmek için çeşitli yöntemler kullanır.",
+    "hyp_tr": "Ağırlık azaltma operasyonları, veya baratriktik cerrahi, stomahın boyutunu azaltmak için çeşitli yöntemleri kullanır.",
+    "raw_output": "Ağırlık azaltma operasyonları, veya baratriktik cerrahi, stomahın boyutunu azaltmak için çeşitli yöntemleri kullanır.",
+    "elapsed_ms": 2758
+  },
+  {
+    "idx": 83,
+    "en": "Transforming this bag mania into an interest for mini-bags has affected the newly emerging models.",
+    "ref_tr": "Çanta hayranlığının minyatür merakına dönüşmesi yeni çıkan modelleri de etkiledi.",
+    "hyp_tr": "Bu çöpçülük maniasını mini çöpler için bir ilgide dönüştürerek yeni ortaya çıkan modellere etki oldu.",
+    "raw_output": "Bu çöpçülük maniasını mini çöpler için bir ilgide dönüştürerek yeni ortaya çıkan modellere etki oldu.",
+    "elapsed_ms": 2538
+  },
+  {
+    "idx": 84,
+    "en": "Then, soldiers responded to the area from which the harassment fire was coming, with howitzer and heavy guns within the rules of engagement.",
+    "ref_tr": "Bunun üzerine angajman kuralları kapsamında, askerler taciz ateşinin açıldığı bölgeye obüs ve ağır silahlarla karşılık verdi.",
+    "hyp_tr": "Daha sonra, ihraç ateşinin geldiği alanlardan askerler, harekât kurallarına uygun olarak hava artı ağır silahlarla yanıt verdi.",
+    "raw_output": "Daha sonra, ihraç ateşinin geldiği alanlardan askerler, harekât kurallarına uygun olarak hava artı ağır silahlarla yanıt verdi.",
+    "elapsed_ms": 3096
+  },
+  {
+    "idx": 85,
+    "en": "The premiere of \"Back to the Future\" was a huge moment for Michael J. Fox professionally.",
+    "ref_tr": "\"Geleceğe Dönüş\" filminin galası Michael J. Fox için çok önemli bir andı.",
+    "hyp_tr": "\"Back to the Future\"'nin ilk gösterimi, Michael J. Fox'e profesyonel olarak büyük bir an oldu.",
+    "raw_output": "\"Back to the Future\"'nin ilk gösterimi, Michael J. Fox'e profesyonel olarak büyük bir an oldu.",
+    "elapsed_ms": 2013
+  },
+  {
+    "idx": 86,
+    "en": "Raquel Santos (28), a mother of two living in RIO DE JANEIRO, consulted a plastic surgeon last Monday to erase the laughter lines around her mouth.",
+    "ref_tr": "RIO DA JANEIRO'da yaşayan iki çocuk annesi Raquel Santos (28), geçen pazartesi günü ağız kenarlarındaki gülmeden kaynaklanan izleri sildirmek için estetik doktoruna başvurdu.",
+    "hyp_tr": "Raquel Santos (28), iki çocuk annesi olup RIO DE JANEIRO'da yaşayan, geçtiğimiz Pazartesi günü ağzındaki gülen çizgilerini ortadan kaldırmak için bir plastik surucuya danıştı.",
+    "raw_output": "Raquel Santos (28), iki çocuk annesi olup RIO DE JANEIRO'da yaşayan, geçtiğimiz Pazartesi günü ağzındaki gülen çizgilerini ortadan kaldırmak için bir plastik surucuya danıştı.",
+    "elapsed_ms": 4200
+  },
+  {
+    "idx": 87,
+    "en": "How can they allow their conscience to stand by her killers?",
+    "ref_tr": "Onun katillerinin yanında yer almayı bunlar nasıl vicdanlarına sığdırıyorlar?",
+    "hyp_tr": "Nasıl onların şahsi yasalarının onun katillerinin yanındayım kalmasını sağlayabilirler?",
+    "raw_output": "Nasıl onların şahsi yasalarının onun katillerinin yanındayım kalmasını sağlayabilirler?",
+    "elapsed_ms": 3609
+  },
+  {
+    "idx": 88,
+    "en": "Once the hike hits, though, the impact is not as dramatic.",
+    "ref_tr": "Faiz arttırıldığı anda da etkisi o kadar belirgin olmaz.",
+    "hyp_tr": "Hiking olursa da, etki oldukça dramatik değil.",
+    "raw_output": "Hiking olursa da, etki oldukça dramatik değil.",
+    "elapsed_ms": 1835
+  },
+  {
+    "idx": 89,
+    "en": "The two-act dark comedy talks about the funny moments that occur when a married couple, accruing unnecessary expenses, rent one of the rooms in their house to pay their credit card debts.",
+    "ref_tr": "İki perdelik kara komedi, gereksiz harcamalar yapan evli bir çiftin kredi kartı borçlarını ödeyebilmek için evlerinin bir odasını kiraya vermeleri sonucu gelişen komik olayları anlatıyor.",
+    "hyp_tr": "İki bölümlü karanlık komedi, evli bir çiftin gereksiz harcamalar yaptığında evlerindeki bir odasını kredi kartı borçlarını ödemek için kiralamakta olduğu sırılsıklam durumların eğlenceli anlarını konu alır.",
+    "raw_output": "İki bölümlü karanlık komedi, evli bir çiftin gereksiz harcamalar yaptığında evlerindeki bir odasını kredi kartı borçlarını ödemek için kiralamakta olduğu sırılsıklam durumların eğlenceli anlarını konu alır.",
+    "elapsed_ms": 4771
+  },
+  {
+    "idx": 90,
+    "en": "Unfortunately, unhealthy diets were found to negatively affect the child's immune system.",
+    "ref_tr": "Ne yazık ki sağlıksız beslenmenin çocuğun bağışıklık sistemini olumsuz yönde etkilediği saptanmıştır.",
+    "hyp_tr": "Uzgunca ki, saldırsız beslenmeler çocuk immün sisteminde olumsuz etkiler bulundu.",
+    "raw_output": "Uzgunca ki, saldırsız beslenmeler çocuk immün sisteminde olumsuz etkiler bulundu.",
+    "elapsed_ms": 2237
+  },
+  {
+    "idx": 91,
+    "en": "He studied at Emporia State University in Kansas and was president of his fraternity and student government.",
+    "ref_tr": "Kansas'taki Emporia Eyalet Üniversitesi'nden mezun oldu ve , kendi kurduğu bir öğrenci dayanışma grubunun da başkanıydı.",
+    "hyp_tr": "O, Kanza'daki Emporia State Üniversitesi'nde öğrenim yaptı ve fraternitesi ve öğrenci hükümetini başkanlık yaptı.",
+    "raw_output": "O, Kanza'daki Emporia State Üniversitesi'nde öğrenim yaptı ve fraternitesi ve öğrenci hükümetini başkanlık yaptı.",
+    "elapsed_ms": 2259
+  },
+  {
+    "idx": 92,
+    "en": "But financial markets around the world started convulsing late last month after China devalued its currency.",
+    "ref_tr": "Ancak tüm dünyadaki finans piyasaları geçen ay sonunda Çin'in para biriminde devalüasyona gitmesinden sonra sarsılmaya başladı.",
+    "hyp_tr": "Ancak son ayda Çin'in para birimi değerini azaltması sonrasında dünya genelindeki finans piyasaları sarsıntıya uğradı.",
+    "raw_output": "Ancak son ayda Çin'in para birimi değerini azaltması sonrasında dünya genelindeki finans piyasaları sarsıntıya uğradı.",
+    "elapsed_ms": 3040
+  },
+  {
+    "idx": 93,
+    "en": "1982 - I Have an Axe to Grind LP (Re-released as MC in 1986)",
+    "ref_tr": "1982 - Şikayetim Var LP (1986'da MC olarak yeniden basıldı.)",
+    "hyp_tr": "1982 - Axeımı Grinlemek LP (1986'da tekrar yayımlandı ve MC olarak çıkarıldı)",
+    "raw_output": "1982 - Axeımı Grinlemek LP (1986'da tekrar yayımlandı ve MC olarak çıkarıldı)",
+    "elapsed_ms": 2419
+  },
+  {
+    "idx": 94,
+    "en": "They killed Miray Ince two weeks ago in the neighbourhood of Sur in Şırnak.",
+    "ref_tr": "İki hafta önce Şırnak'ın Sur Mahallesi'nde Miray İnce'yi öldürdüler.",
+    "hyp_tr": "Onlar iki hafta önce Şırnak'in Sur semtindeki Miray Ince'yi öldürdü.",
+    "raw_output": "Onlar iki hafta önce Şırnak'in Sur semtindeki Miray Ince'yi öldürdü.",
+    "elapsed_ms": 2002
+  },
+  {
+    "idx": 95,
+    "en": "A recent study of more than 2,000 high-school students displaying depressive symptoms found that if the sufferer had a high enough percentage of \"healthy mood\" friends, their chances of recovering doubled.",
+    "ref_tr": "2.000'den fazla depresif semptom gösteren lise öğrencisi arasında yapılan bir araştırma, bu sıkıntıdan muzdarip olan kişinin yüksek sayıda \"sağlıklı moddaki\" arkadaşı varsa iyileşme şanslarının iki katına çıktığını gösterdi.",
+    "hyp_tr": "Son araştırmada, 2.000'den fazla depresif semptom gösteren lise öğrencisi incelendi ve hastanın \"sağlıklı ruh haline\" sahip arkadaşlarının yüzdesi yüksek olması durumunda, onun iyileşme şansının iki katına çıktığını buldu.",
+    "raw_output": "Son araştırmada, 2.000'den fazla depresif semptom gösteren lise öğrencisi incelendi ve hastanın \"sağlıklı ruh haline\" sahip arkadaşlarının yüzdesi yüksek olması durumunda, onun iyileşme şansının iki katına çıktığını buldu.",
+    "elapsed_ms": 9585
+  },
+  {
+    "idx": 96,
+    "en": "Maybe they need to take my licence off me and push me away and I've got no doubt what I'm saying now might make them think about that.",
+    "ref_tr": "Belki benim lisansımı almak ve beni dışarı atmaya ihtiyaç duyuyorlar ancak benim söylediklerimin onları neleri düşündüreceğinden kuşkum yok.",
+    "hyp_tr": "Belki lisansımı almamız ve uzaklaştırmam gerekebilir ve şimdi söylediğim şey onları bu yöne düşünebilir.",
+    "raw_output": "Belki lisansımı almamız ve uzaklaştırmam gerekebilir ve şimdi söylediğim şey onları bu yöne düşünebilir.",
+    "elapsed_ms": 3583
+  },
+  {
+    "idx": 97,
+    "en": "Stuck for an unknown amount of time on a strip of road between the two countries' checkpoints, those fleeing violence in their homelands pitched tents and settled in.",
+    "ref_tr": "Kendi ülkelerindeki şiddetten kaçarak gelen göçmenler iki ülkenin kontrol noktaları arasında belirsiz bir süre boyunca yol kenarında çadır kurup bu çadırlara yerleştiler.",
+    "hyp_tr": "İki ülkenin kontrol noktasının arası bir yol parçasında sürtükleyerek bilinmeyen bir süre boyunca duran ve kendi ülkelerindeki şiddet ngazalarından kaçanlar, tarpülleri kalkardı ve yerleştiler.",
+    "raw_output": "İki ülkenin kontrol noktasının arası bir yol parçasında sürtükleyerek bilinmeyen bir süre boyunca duran ve kendi ülkelerindeki şiddet ngazalarından kaçanlar, tarpülleri kalkardı ve yerleştiler.",
+    "elapsed_ms": 6357
+  },
+  {
+    "idx": 98,
+    "en": "Another area of study to look into during mid-term break should be solving mock exams.",
+    "ref_tr": "Yarı yıl tatilinde yapacağınız bir diğer çalışma da deneme sınavları çözmek olmalı.",
+    "hyp_tr": "Orta vaka期间应研究的另一个领域应该是解决模拟考试。",
+    "raw_output": "Orta vaka期间应研究的另一个领域应该是解决模拟考试。 \n\n（注：这里的翻译保持了与提供的示例相似的结构，但考虑到中文原文可能不是直接翻译自英文，而是参考了某个上下文，因此在土耳其语中进行了适当的调整以确保自然流畅。） \n\n更自然的翻译为：\nTurkish: Orta vaka sırasında araştırmaya değer bir alan, benzer sınavlar çözme olabilir.",
+    "elapsed_ms": 9341
+  },
+  {
+    "idx": 99,
+    "en": "Constable Lachlan Perhavec wasn't too keen on getting his uniform wet, so he employed a safer tactic - \"good police negotiation.\"",
+    "ref_tr": "Polis Memuru Lachlan Perhavec üniformasını ıslatmak istemedi ve daha güvenli bir taktik kullandı - \"iyi polis müzakeresi\".",
+    "hyp_tr": "Constable Lachlan Perhavec giysilerini ıvır zıvır ırmak istemiyordu, bu yüzden daha güvenli bir teknik kullandı - \"iyi polis müzakeresi.\"",
+    "raw_output": "Constable Lachlan Perhavec giysilerini ıvır zıvır ırmak istemiyordu, bu yüzden daha güvenli bir teknik kullandı - \"iyi polis müzakeresi.\"",
+    "elapsed_ms": 5085
+  },
+  {
+    "idx": 100,
+    "en": "I have now started to use alkaline, but my appetite for meals hasn't diminished, I cannot lose any weight.",
+    "ref_tr": "Şu anda alkalen kullanmaya başladım ama yeme isteğim azalmıyor, hiç kilo veremiyorum.",
+    "hyp_tr": "Şimdi alüne kullanmaya başladım, ancak yemek isteğim azalmamış, ağırlığımı kaybetmiyorum.",
+    "raw_output": "Şimdi alüne kullanmaya başladım, ancak yemek isteğim azalmamış, ağırlığımı kaybetmiyorum.",
+    "elapsed_ms": 4767
+  },
+  {
+    "idx": 101,
+    "en": "Ali Seçkiner Alıcı, Erkoç Torun, Nedim Yıldız, Zeynep Göknur Yıldız and Ziya Özsökmenler were among those who attended.",
+    "ref_tr": "Bu isimler arasında Ali Seçkiner Alıcı, Erkoç Torun, Nedim Yıldız ile Zeynep Göknur Yıldız ve Ziya Özsökmenler de yer aldı.",
+    "hyp_tr": "Ali Seçkiner Alıcı, Erkoç Torun, Nedim Yıldız, Zeynep Göknur Yıldız ve Ziya Özsökmenler arasında bulunanlar arasındaydı.",
+    "raw_output": "Ali Seçkiner Alıcı, Erkoç Torun, Nedim Yıldız, Zeynep Göknur Yıldız ve Ziya Özsökmenler arasında bulunanlar arasındaydı.",
+    "elapsed_ms": 3972
+  },
+  {
+    "idx": 102,
+    "en": "The company sold the new stock at 125 pence per share, which marked a 2.4-percent discount to the closing price on Tuesday.",
+    "ref_tr": "Şirket yeni senetlerini hisse başına 125 peniye sattı ve bu rakam Salı günkü kapanışa göre yüzde 2,4 indirimli oldu.",
+    "hyp_tr": "Şirket, her hisse başına 125 pence fiyata yeni hisse sattı, bu, Salı gününün kapanış fiyatına göre %2,4 indirim belirten bir fiyattı.",
+    "raw_output": "Şirket, her hisse başına 125 pence fiyata yeni hisse sattı, bu, Salı gününün kapanış fiyatına göre %2,4 indirim belirten bir fiyattı.",
+    "elapsed_ms": 5726
+  },
+  {
+    "idx": 103,
+    "en": "UNEMPLOYMENT in Scotland remained unchanged at 164,000 during the period May to July while the number out of work for the UK as a whole increased by 10,000 to 1.82 million during the same period.",
+    "ref_tr": "İŞSİZLİK İskoçya'da Mayıs-Temmuz dönemi arasında 164.000 ile değişmeden kalırken İngiltere genelinde işsiz kalanların sayısı 10.000 kişi artarak 1,82 milyona yükseldi.",
+    "hyp_tr": "Skottlând'daki İŞSİZLİK, Mayıs ile Temmuz döneminde 164.000 olarak değişmedikken, Birleşik Krallık genelinde işsiz kalanların sayısı aynı dönemde 10.000 artarak 1.82 milyona yükseldi.",
+    "raw_output": "Skottlând'daki İŞSİZLİK, Mayıs ile Temmuz döneminde 164.000 olarak değişmedikken, Birleşik Krallık genelinde işsiz kalanların sayısı aynı dönemde 10.000 artarak 1.82 milyona yükseldi.",
+    "elapsed_ms": 7456
+  },
+  {
+    "idx": 104,
+    "en": "This includes a \"unique shaped-charge warhead that delivers outstanding behind-armour-effects inside the target.\"",
+    "ref_tr": "Bunun içinde \"benzersiz biçimli ve hedefe zırhı geçerek büyük darbe vuran savaş başlığı\" var.",
+    "hyp_tr": "Bu, hedef içinde \"aynı zamanda armutun arkasında da harika etkiler sağlayan benzersiz bir şekillendirilmiş silah başlığı\" içerir.",
+    "raw_output": "Bu, hedef içinde \"aynı zamanda armutun arkasında da harika etkiler sağlayan benzersiz bir şekillendirilmiş silah başlığı\" içerir.",
+    "elapsed_ms": 3813
+  },
+  {
+    "idx": 105,
+    "en": "Whatever the bottom-up, touchy-feely image Corbyn wants to convey - remember, he even touched me - message discipline remains important in the age of 24/7 TV and especially in the maelstrom that is social media, a hotbed of paranoia and betrayal.",
+    "ref_tr": "Bana dokunduğunu da göz önünde bulundurursak, Corbyn'nin iletmeye çalıştığı detaydan-genele, yılışık imaj ne olursa olsun 7/24 TV çağında ve bilhassa paranoya ve ihanet yatağı olan sosyal medya girdabında mesaj disiplini önemini korumaya devam ediyor.",
+    "hyp_tr": "Corbyn'in istedikleri hangi alttan yukarıya, duygusal görüntüyü - hatırlayın, bileşimde bile beni bileştirdi - mesaj disiplini 24/7 televizyon çağında ve özellikle sosyal medya dünyasında, paranoyadan ve huzursuzlukların kalabalık çatırasında önemlidir.",
+    "raw_output": "Corbyn'in istedikleri hangi alttan yukarıya, duygusal görüntüyü - hatırlayın, bileşimde bile beni bileştirdi - mesaj disiplini 24/7 televizyon çağında ve özellikle sosyal medya dünyasında, paranoyadan ve huzursuzlukların kalabalık çatırasında önemlidir.",
+    "elapsed_ms": 8833
+  },
+  {
+    "idx": 106,
+    "en": "You never know what difference your friendship could make.",
+    "ref_tr": "Arkadaşlığınızın nasıl bir fark yaratacağını bilemezsiniz.",
+    "hyp_tr": "dostluğun seni ne kadar farklılık getirebileceğini bilmiyorsun.",
+    "raw_output": "dostluğun seni ne kadar farklılık getirebileceğini bilmiyorsun.",
+    "elapsed_ms": 1975
+  },
+  {
+    "idx": 107,
+    "en": "\"Scoring\" and \"conceding\" teams face off",
+    "ref_tr": "\"Atan\" ve \"yiyen karşı karşıya",
+    "hyp_tr": "\"Gol atmayan\" ve \"gol kaçıran\" takımlar karşılaşıyor",
+    "raw_output": "\"Gol atmayan\" ve \"gol kaçıran\" takımlar karşılaşıyor",
+    "elapsed_ms": 2177
+  },
+  {
+    "idx": 108,
+    "en": "Hayne likened the blunder to his Origin debut back in 2007 when a pass in his own in-goal led to a Queensland try.",
+    "ref_tr": "Hayne, Queensland'a sayı yaptıran geri pasıyla 2007 Origin ilk maçını da hatırlattı.",
+    "hyp_tr": "Hayne, bu hatanın 2007 yılında kendi in-goal alanına bir pas attığında Kaldilland takımıya olanak sağladığı Queensland'a geçme try'ine benzetildiğini söyledi.",
+    "raw_output": "Hayne, bu hatanın 2007 yılında kendi in-goal alanına bir pas attığında Kaldilland takımıya olanak sağladığı Queensland'a geçme try'ine benzetildiğini söyledi.",
+    "elapsed_ms": 6402
+  },
+  {
+    "idx": 109,
+    "en": "Russia and Turkey are countries that seem to have many allies but actually don't have so many, and they are dependent upon each other.",
+    "ref_tr": "Rusya ve Türkiye gibi dostu çokmuş gibi görünen ama özünde pek de öyle olmayan iki komşu ülke aslında birbirine muhtaç.",
+    "hyp_tr": "Rusya ve Türkiye, birçok dostu görünmesine rağmen gerçekte çok az dostu olan ve birbiri bağımlı ülkelerdir.",
+    "raw_output": "Rusya ve Türkiye, birçok dostu görünmesine rağmen gerçekte çok az dostu olan ve birbiri bağımlı ülkelerdir.",
+    "elapsed_ms": 3173
+  },
+  {
+    "idx": 110,
+    "en": "You can send us your pictures and videos or an SMS to 61124.",
+    "ref_tr": "Fotoğraf ve videolarınızı veya 61124'e SMS gönderebilirsiniz.",
+    "hyp_tr": "Resimleriniz ve videolarınızı veya bir SMS'yi 61124'a gönderebilirsiniz.",
+    "raw_output": "Resimleriniz ve videolarınızı veya bir SMS'yi 61124'a gönderebilirsiniz.",
+    "elapsed_ms": 3738
+  },
+  {
+    "idx": 111,
+    "en": "Lamb met Prentiss when he and Abigail both performed at a summer fair three years ago.",
+    "ref_tr": "Lamb ile Prentiss, üç yıl önce Lamb ile Abigail bir yaz festivalinde sahneye çıktıklarında tanışmışlardı.",
+    "hyp_tr": "Lamb üç yıl önce bir yaz ferialde hem Prentiss'in hem de Abigail'in performanslarıyla tanıştı.",
+    "raw_output": "Lamb üç yıl önce bir yaz ferialde hem Prentiss'in hem de Abigail'in performanslarıyla tanıştı.",
+    "elapsed_ms": 2908
+  },
+  {
+    "idx": 112,
+    "en": "It's one thing any parent soon learns: when your child loves a book, it won't be long before you know it almost by heart.",
+    "ref_tr": "Her ebeveynin kısa zamanda öğrendiği bir şeydir bu: çocuğunuz bir kitabı sevdiğinde, onu neredeyse ezbere öğrenmenizin fazla vakit almayacağını bilirsiniz.",
+    "hyp_tr": "Bir anne veya babanın öğrenmesi gereken bir şey: Çocuk bir kitibi sevmeye başlarsa, neredeyse içine baktığınızdan kısa süre sonra siz de bilirsiniz.",
+    "raw_output": "Bir anne veya babanın öğrenmesi gereken bir şey: Çocuk bir kitibi sevmeye başlarsa, neredeyse içine baktığınızdan kısa süre sonra siz de bilirsiniz.",
+    "elapsed_ms": 4894
+  },
+  {
+    "idx": 113,
+    "en": "According to the proposal, goods and services from Turkish companies and firms will be used in cases where it is impossible to provide them from sources other than Turkey and domestic production in Russia brings serious additional costs.",
+    "ref_tr": "Taslağa göre, Türkiye dışında başka kaynaklardan sağlanması imkansız veya Rusya'daki yerli üretimin ciddi ek maliyet getireceği durumlarda Türk şirket ve firmalarının ürün ve hizmetlerinden yararlanılabilecek.",
+    "hyp_tr": "İstek uyarınca, Türk şirketlerinin ve firmalarının malları ve hizmetleri, diğer kaynaklardan sağlama mümkün olmamış durumlarda ve Rusya'daki yerel üretim, serbestçe ek maliyetler getiriyorsa kullanılmaya müsait olacak.",
+    "raw_output": "İstek uyarınca, Türk şirketlerinin ve firmalarının malları ve hizmetleri, diğer kaynaklardan sağlama mümkün olmamış durumlarda ve Rusya'daki yerel üretim, serbestçe ek maliyetler getiriyorsa kullanılmaya müsait olacak.",
+    "elapsed_ms": 6244
+  },
+  {
+    "idx": 114,
+    "en": "According to the research, the final investment decision for most of the aforementioned projects was later shelved until 2017, and the first production goals are targeting the years between 2020 and 2023.",
+    "ref_tr": "Araştırmaya göre, söz konusu projelerin çoğunun nihai yatırım kararı 2017 ve sonrasına ertelenirken, ilk üretim hedefleri de 2020 ila 2023 yılları arasına kaydı.",
+    "hyp_tr": "Araştırma göre, en fazla bu öncesindeki projelerin son yatırım kararları 2017'a bırakıldı ve ilk üretim hedefleri 2020-2023 yılları arasında yer almaya odaklanıyor.",
+    "raw_output": "Araştırma göre, en fazla bu öncesindeki projelerin son yatırım kararları 2017'a bırakıldı ve ilk üretim hedefleri 2020-2023 yılları arasında yer almaya odaklanıyor.",
+    "elapsed_ms": 5512
+  },
+  {
+    "idx": 115,
+    "en": "Steamed vegetables offer a satisfactory flavour for the diner with their fresh and vibrant appearance.",
+    "ref_tr": "Buharda pişirilen sebzeler daha diri ve canlı görünümleriyle yiyene de tatminkar bir ziyafet sunar.",
+    "hyp_tr": "Steamed meyve ve sebzeleri, canlı ve canlı görünümü ile yemci için memnuniyet verici bir tad sunar.",
+    "raw_output": "Steamed meyve ve sebzeleri, canlı ve canlı görünümü ile yemci için memnuniyet verici bir tad sunar.",
+    "elapsed_ms": 3190
+  },
+  {
+    "idx": 116,
+    "en": "23 people from 18 different countries were killed in the attack which targeted a luxury hotel known to be preferred by foreigners and officials from the United Nations in the West African country Burkina Faso.",
+    "ref_tr": "Batı Afrika ülkesi Burkina Faso'da yabancılar ve Birleşmiş Milletler görevlileri tarafından tercih edildiği bilinen lüks bir oteli hedef alan saldırıda, 18 farklı ülkeden 23 kişi hayatını kaybetti.",
+    "hyp_tr": "Burkina Faso'daki Batı ülkesinden farklı 18 ülkeden来的翻译人员：这段文本的土耳其翻译如下：",
+    "raw_output": "Burkina Faso'daki Batı ülkesinden farklı 18 ülkeden来的翻译人员：这段文本的土耳其翻译如下：\n\nTurkish: Burkina Faso'daki batısında, yabancılar ve BM yetkililerinin tercih ettiği bir lüks otel hedefliynthia saldırıda 23 kişi öldü.",
+    "elapsed_ms": 6599
+  },
+  {
+    "idx": 117,
+    "en": "It is rich in vitamin B1, B12 and K.",
+    "ref_tr": "B1, B12 ve K vitaminleri yönünden de zengindir.",
+    "hyp_tr": "Vitamin B1, B12 ve K açısından zengin.",
+    "raw_output": "Vitamin B1, B12 ve K açısından zengin.",
+    "elapsed_ms": 1745
+  },
+  {
+    "idx": 118,
+    "en": "To do this, your digestive system should work healthily.",
+    "ref_tr": "Bunun için sindirim sisteminizin sağlıklı çalışması gerekir.",
+    "hyp_tr": "Bu için, diger sisteminiz sağlıklı çalışması gerekmektedir.",
+    "raw_output": "Bu için, diger sisteminiz sağlıklı çalışması gerekmektedir.",
+    "elapsed_ms": 1802
+  },
+  {
+    "idx": 119,
+    "en": "Application to UNESCO for the island no woman can enter",
+    "ref_tr": "Kadın girmeyen ada için UNESCO'ya başvuru",
+    "hyp_tr": "UNESCO'ya ada başvurusu - her kadın giremiyor",
+    "raw_output": "UNESCO'ya ada başvurusu - her kadın giremiyor",
+    "elapsed_ms": 1673
+  },
+  {
+    "idx": 120,
+    "en": "In a 911 call, his voice only slightly shaky, college professor Shannon Lamb told police he had shot his girlfriend and officers needed to get over to their house.",
+    "ref_tr": "911'i arayan Üniversite Profesörü Shannon Lamb, polise kız arkadaşını silahla vurduğunu ve polisin evlerin gelmesi gerektiğini sesi yalnızca biraz titrek şekilde söyledi.",
+    "hyp_tr": "911 aralığındaki bir sesle, sadece az titreyen voçuyla üniversite profesörü Shannon Lamb polisten, annesini okşamış ve polislere odlarına geçip onlara ihtiyacı olduğunu söyledi.",
+    "raw_output": "911 aralığındaki bir sesle, sadece az titreyen voçuyla üniversite profesörü Shannon Lamb polisten, annesini okşamış ve polislere odlarına geçip onlara ihtiyacı olduğunu söyledi.",
+    "elapsed_ms": 4448
+  },
+  {
+    "idx": 121,
+    "en": "The bodies of 29 of the worshipers killed when a crane crashed collapsed at Mecca's Grand Central Mosque were carried through the streets",
+    "ref_tr": "Bir vincin Mescid-i Haram'a düşmesiyle hayatını kaybeden 29 hacının naaşları yol boyunca omuzlarda taşındı",
+    "hyp_tr": "Mecca'nın Büyük Merkez Camii'nde, kranın düşmesiyle öldürülen 29 ibadetçi cesidleri sokaklara taşındı.",
+    "raw_output": "Mecca'nın Büyük Merkez Camii'nde, kranın düşmesiyle öldürülen 29 ibadetçi cesidleri sokaklara taşındı.",
+    "elapsed_ms": 4162
+  },
+  {
+    "idx": 122,
+    "en": "But unfortunately it is not perceived like this.",
+    "ref_tr": "Ama ne yazık ki böyle algılanmıyor.",
+    "hyp_tr": "Fakat üzgün olmak üzere böyle algılamazlar.",
+    "raw_output": "Fakat üzgün olmak üzere böyle algılamazlar.",
+    "elapsed_ms": 1784
+  },
+  {
+    "idx": 123,
+    "en": "CBS News correspondent Charlie D'Agata reported that even prison inmates were enlisted in the race to finish the razor wire fence between Hungary and Serbia.",
+    "ref_tr": "CBS News muhabiri Charlie D'Agata, Macaristan ile Sırbistan arasına dikenli tel çekme çalışmalarında hapishanelerdeki mahkumların bile görevlendirildiğini duyurdu.",
+    "hyp_tr": "CBS Haber Ajansı correspondenti Charlie D'Agata'nın bildirdiği according to, hatta hapishane hükümleri bile Macaristan ve Sırbistan arasında şeritli elektrikli duvarın bitirilmesine katıldıklarıyla ilgili.",
+    "raw_output": "CBS Haber Ajansı correspondenti Charlie D'Agata'nın bildirdiği according to, hatta hapishane hükümleri bile Macaristan ve Sırbistan arasında şeritli elektrikli duvarın bitirilmesine katıldıklarıyla ilgili.",
+    "elapsed_ms": 6181
+  },
+  {
+    "idx": 124,
+    "en": "The Broncos game was probably a good game, I haven't watched it yet but what was the score? 16-12?",
+    "ref_tr": "Broncos maçı herhalde iyi bir maçtı, onu henüz izlemedim, ama skoru neydi? 16-12?",
+    "hyp_tr": "Broncos oyunu muhtemelen iyi bir oyun oldu, henüz izlememiştim ama skor neydi? 16-12?",
+    "raw_output": "Broncos oyunu muhtemelen iyi bir oyun oldu, henüz izlememiştim ama skor neydi? 16-12?",
+    "elapsed_ms": 3640
+  },
+  {
+    "idx": 125,
+    "en": "Jeffrey Lacker, president of the Federal Reserve Bank of Richmond, Va., noted this month that \"the Fed has a history of overreacting to financial market movements that seem unconnected to economic fundamentals.\"",
+    "ref_tr": "Federal Reserve Bank of Richmond, Va. Başkanı Jeffrey Lacker bu ay \"Fed'in ekonomik temellerle bağlantılı görünmeyen finans piyasası hareketlerine geçmişte aşırı tepki gösterdiğine\" dikkat çekti.",
+    "hyp_tr": "Jeffrey Lacker, Virjinya Federal Reserve Bankı başkanı, bu ay \"Fed, finans piyasalarının ekonomik temellere bağlanmamış görünümlerine tepki verirken aşırı reaksiyon gösterme tarihçesi vardır\" diye belirtti.",
+    "raw_output": "Jeffrey Lacker, Virjinya Federal Reserve Bankı başkanı, bu ay \"Fed, finans piyasalarının ekonomik temellere bağlanmamış görünümlerine tepki verirken aşırı reaksiyon gösterme tarihçesi vardır\" diye belirtti.",
+    "elapsed_ms": 7906
+  },
+  {
+    "idx": 126,
+    "en": "More specifically, the market over the past 35 years or so is most often up sharply - about 14 percent - heading into the rate hike, fairly flat in the 250 days after (average gain of 2.6 percent) then back to normal once 500 days have passed, with average return in the past six cycles of 14.4 percent, according to a recent analysis Bob Doll, chief equity strategist at Nuveen Asset Management, posted on Barron's.",
+    "ref_tr": "Nuveen Varlık Yönetimi analistlerinden Bob Doll'un, Barron's'da paylaştığı güncel bir analize göre, piyasa daha çok son 35 senede genellikle keskin yükselişler kaydedip -yüzde 14 civarı- 250 gün sonrasında ise faiz artırımına doğru düz bir çizgide ilerliyor (ortalama yüzde 2,6 artış) ve 500 gün sonrasında ise normale dönüp son altı döngüde yüzde 14,4'lük ortalama getiri sağladı.",
+    "hyp_tr": "Önemli olarak, son 35 yıl boyunca piyasa genellikle artış gösteriyor - yaklaşık %14 derecede - faiz oranlarının yükseltildiği zamanlarda; 250 gün sonra (ortalama kazanç %2,6) oldukça sabit kalıyor; 500 gün geçtikten sonra normale dönmekte olup, son altı döngüdeki ortalama geri dönüş %14,4'e ulaşmaktadır, diye bir analiz Bob Doll, Nuveen Asset Management'in ana ekonomistidir ve Barron's'a yayınladı.",
+    "raw_output": "Önemli olarak, son 35 yıl boyunca piyasa genellikle artış gösteriyor - yaklaşık %14 derecede - faiz oranlarının yükseltildiği zamanlarda; 250 gün sonra (ortalama kazanç %2,6) oldukça sabit kalıyor; 500 gün geçtikten sonra normale dönmekte olup, son altı döngüdeki ortalama geri dönüş %14,4'e ulaşmaktadır, diye bir analiz Bob Doll, Nuveen Asset Management'in ana ekonomistidir ve Barron's'a yayınladı.",
+    "elapsed_ms": 12365
+  },
+  {
+    "idx": 127,
+    "en": "He could not be revived and he died the next morning.",
+    "ref_tr": "Kendisi canlandırılamadı ve sonraki sabah hayatını kaybetti.",
+    "hyp_tr": "Onu sıvıştırılamaz kalmış ve next morning'da ölmüştür.",
+    "raw_output": "Onu sıvıştırılamaz kalmış ve next morning'da ölmüştür.",
+    "elapsed_ms": 2036
+  },
+  {
+    "idx": 128,
+    "en": "People badmouth what they do not know; they fabricate and fabricate.",
+    "ref_tr": "Anlamadığının arkasından konuşur insanlar, uydurur da uydurur.",
+    "hyp_tr": "Kişi bilmediği şeyleri kırpmazlar; yalanlar yapar ve yalanlar yapar.",
+    "raw_output": "Kişi bilmediği şeyleri kırpmazlar; yalanlar yapar ve yalanlar yapar.",
+    "elapsed_ms": 2277
+  },
+  {
+    "idx": 129,
+    "en": "They had a dog named Lightning that lived with them at the brick house that backs up to a bayou in Gautier.",
+    "ref_tr": "Gautier'de bir nehrin kenarında bulunan tuğla evlerinde onlarla beraber yaşayan Lightning adında bir köpekleri vardı.",
+    "hyp_tr": "Onlar, Gautier'deki taş evin arkasına bir bayou açık olan evlerinde yaşayan adı Lightning olan bir köpeğe sahiptiler.",
+    "raw_output": "Onlar, Gautier'deki taş evin arkasına bir bayou açık olan evlerinde yaşayan adı Lightning olan bir köpeğe sahiptiler.",
+    "elapsed_ms": 3714
+  },
+  {
+    "idx": 130,
+    "en": "As much as my objective, outsider status over the phone helps people in moments of desperation, the long-term support comes from a close, personal family and friend network.",
+    "ref_tr": "Benim hedefim doğrultusunda, telefondaki bir yabancı statüsü insanlara zor durumda kaldıkları anlarda yardımcı oluyor; ama uzun vadeli destek yakın kişisel ağları olan aile ve arkadaşlardan geliyor.",
+    "hyp_tr": "Telefon üzerinden dış kalmamın benim amacım kadar insanlara acil anlarda yardımcı olabildiği kadar, uzun vadeli destek ise yakındaki kişisel aile ve dost ağından geliyor.",
+    "raw_output": "Telefon üzerinden dış kalmamın benim amacım kadar insanlara acil anlarda yardımcı olabildiği kadar, uzun vadeli destek ise yakındaki kişisel aile ve dost ağından geliyor.",
+    "elapsed_ms": 4272
+  },
+  {
+    "idx": 131,
+    "en": "Matt Damon downplays diversity in filmmaking",
+    "ref_tr": "Matt Damon, film yapımındaki çeşitliliği önemsiz gibi gösteriyor",
+    "hyp_tr": "Matt Damon, sanatçılıkta çeşitliliği azaltıyor",
+    "raw_output": "Matt Damon, sanatçılıkta çeşitliliği azaltıyor",
+    "elapsed_ms": 1484
+  },
+  {
+    "idx": 132,
+    "en": "All of it seems logical to me too, but my situation is a little bit different.",
+    "ref_tr": "Bana da çok mantıklı geliyor hepsi ama benim durumum biraz farklı.",
+    "hyp_tr": "Benim durumum biraz farklı görünüyor da, ama hepsi mantıklı gibi geliyor bana.",
+    "raw_output": "Benim durumum biraz farklı görünüyor da, ama hepsi mantıklı gibi geliyor bana.",
+    "elapsed_ms": 2023
+  },
+  {
+    "idx": 133,
+    "en": "During a friendly conversation with fan Udoh, Van Persie said, \"I came to watch you.\"",
+    "ref_tr": "Kendisinin hayranı olan Udoh ile sıcak bir sohbet gerçekleştiren Van Persie \"Ben seni izlemeye geldim.\"",
+    "hyp_tr": "Fan Udoh ile olan dost canlısı bir konuştuklarında, Van Persie, \"Sizi izlemeye geldim.\" dedi.",
+    "raw_output": "Fan Udoh ile olan dost canlısı bir konuştuklarında, Van Persie, \"Sizi izlemeye geldim.\" dedi.",
+    "elapsed_ms": 2876
+  },
+  {
+    "idx": 134,
+    "en": "Some pundits point out that the splintered field is likely contributing to Trump's lead, while anti-Trump support is be spread diffusely among more than a dozen other candidates.",
+    "ref_tr": "Bazı uzmanlar, dağınık olan alanın da Trump'un öne çıkmasına katkıda bulunabileceğine işaret ediyor ve Trump karşıtı desteğin bir düzineden fazla aday arasında dağılmış olduğu da bir gerçek.",
+    "hyp_tr": "Bazı uzmanlar, dağılmış bölgeyi Trump'un öne geçmesine katkıda bulunabilecekken, anti-Trump desteği onların üzerindeki çok sayıda diğer aday arasında yayılmış olabileceğini vurguluyor.",
+    "raw_output": "Bazı uzmanlar, dağılmış bölgeyi Trump'un öne geçmesine katkıda bulunabilecekken, anti-Trump desteği onların üzerindeki çok sayıda diğer aday arasında yayılmış olabileceğini vurguluyor.",
+    "elapsed_ms": 3847
+  },
+  {
+    "idx": 135,
+    "en": "Istanbul deputy Gülay Yedekçi arrived early and sat near the section allocated to the General President Kılıçdaroğlu instead of sitting in the area allocated to the deputies.",
+    "ref_tr": "stanbul milletvekili Gülay Yedekçi ise milletvekilleri için ayrılan yerde oturmak yerine, erken gelerek Genel Başkan Kılıçdaroğlu'na ayrılan yerin yanına oturdu.",
+    "hyp_tr": "İstanbul milletvekili Gülay Yedekçi erkenarrivée yaptı ve Genel Başkanı Kılıçdaroğlu'a ayrılan bölgenin yakınındaki yerine milletvekilleri için ayrılan alan yerine oturdu.",
+    "raw_output": "İstanbul milletvekili Gülay Yedekçi erkenarrivée yaptı ve Genel Başkanı Kılıçdaroğlu'a ayrılan bölgenin yakınındaki yerine milletvekilleri için ayrılan alan yerine oturdu.",
+    "elapsed_ms": 4549
+  },
+  {
+    "idx": 136,
+    "en": "When we look at \"Blackstar\" as a whole, it was created on a very strong musical structure, but it feels like it was produced with sincere and instantaneous feelings as well.",
+    "ref_tr": "Bütünüyle baktığımızda çok güçlü bir müzikal yapı üzerine kurulu ama bir o kadar da içtenlikli, anlık hislerle yapılmış gibi \"Blackstar\"...",
+    "hyp_tr": "\"Blackstar'yı tam olarak değerlendirdiğimizde, çok güçlü bir müzikal yapı üzerinde oluşturuldu ancak aynı zamanda gerçek duygulardan ve anında hissedilen duygulardan da hazırlanmış gibi hiss edilir.",
+    "raw_output": "\"Blackstar'yı tam olarak değerlendirdiğimizde, çok güçlü bir müzikal yapı üzerinde oluşturuldu ancak aynı zamanda gerçek duygulardan ve anında hissedilen duygulardan da hazırlanmış gibi hiss edilir.",
+    "elapsed_ms": 4955
+  },
+  {
+    "idx": 137,
+    "en": "Afterwards, some sections supported Burak Yılmaz and protested the supporters who reacted against their own player senselessly.",
+    "ref_tr": "Ardından bazı tribünler Burak Yılmaz'a destek verdiler ve kendi oyuncularına anlamsız tepki koyan taraftarları protesto ettiler.",
+    "hyp_tr": "Sonra, bazı bölümler Burak Yılmaz'i destekledi ve kendi oyuncularına karşısensezce tepki gösteren destekçileri protesto etti.",
+    "raw_output": "Sonra, bazı bölümler Burak Yılmaz'i destekledi ve kendi oyuncularına karşısensezce tepki gösteren destekçileri protesto etti.",
+    "elapsed_ms": 5238
+  },
+  {
+    "idx": 138,
+    "en": "Six in 10 Republicans in Monday's new ABC/Post poll say they want a political outsider over someone with government experience.",
+    "ref_tr": "Pazartesi günü yapılan yeni ABC/Post anketinde her 10 Cumhuriyetçiden altısı, hükümet deneyimi olan biri yerine dışarıdan birisini istediklerini söylüyor.",
+    "hyp_tr": "Pazartesi günü yapılan yeni ABC/Post ankarama göre, yüzde altısı共和党选民在周一的新ABC/Post民意调查中表示，他们更倾向于选择一个政治局外人而不是有政府经验的人。",
+    "raw_output": "Pazartesi günü yapılan yeni ABC/Post ankarama göre, yüzde altısı共和党选民在周一的新ABC/Post民意调查中表示，他们更倾向于选择一个政治局外人而不是有政府经验的人。",
+    "elapsed_ms": 4449
+  },
+  {
+    "idx": 139,
+    "en": "After Detroit tacked on an insurance run in the top of the ninth, Mauer ripped an RBI double to the gap against Tigers closer Bruce Rondon to make it 5-4.",
+    "ref_tr": "Detroit dokuzunculuğu garanti edecek koşu için uğraştıktan sonra Mauer RBI'yi geçti ve Tigers'la arayı açtı ve 5-4 yaparak Bruce Rondon'a yaklaştı.",
+    "hyp_tr": "Detroit'nin dokuzuncu inning'in üst kısmında sigorta koşusunu ekledikten sonra, Mauer Tigers'ın klosörü Bruce Rondon'a aralığa bir RBI ikili attı ve skoru 5-4 yaparak eşittirdi.",
+    "raw_output": "Detroit'nin dokuzuncu inning'in üst kısmında sigorta koşusunu ekledikten sonra, Mauer Tigers'ın klosörü Bruce Rondon'a aralığa bir RBI ikili attı ve skoru 5-4 yaparak eşittirdi.",
+    "elapsed_ms": 5115
+  },
+  {
+    "idx": 140,
+    "en": "Joint forces created by the police and gendarme special operation units completed their duties and the commandos took their place.",
+    "ref_tr": "Polis ve jandarma özel harekât birliklerinden oluşturulan müşterek timler, görevlerini tamamlayarak yerlerini komandolara bıraktı.",
+    "hyp_tr": "Polis ve Jandarma Özel Operasyon Birimleri tarafından oluşturulan ortak güçler görevlerini tamamladı ve komandolar yerini aldı.",
+    "raw_output": "Polis ve Jandarma Özel Operasyon Birimleri tarafından oluşturulan ortak güçler görevlerini tamamladı ve komandolar yerini aldı.",
+    "elapsed_ms": 3124
+  },
+  {
+    "idx": 141,
+    "en": "About half of economists surveyed recently by Bloomberg predicted a rate increase this week.",
+    "ref_tr": "Yakın zamanda Bloomberg'in görüştüğü ekonomistlerin yarısı bu hafta bir faiz artışı bekliyordu.",
+    "hyp_tr": "Anketlenen ekonomistlerin yaklaşık yarısı bu hafta bir faiz oranının artacağını tahmin etti.",
+    "raw_output": "Anketlenen ekonomistlerin yaklaşık yarısı bu hafta bir faiz oranının artacağını tahmin etti.",
+    "elapsed_ms": 3074
+  },
+  {
+    "idx": 142,
+    "en": "Roughly three in 10 say they have a negative view.",
+    "ref_tr": "Kabaca 10'u içinden üç tanesi olumsuz görüşü olduğunu ifade ediyor.",
+    "hyp_tr": "Yaklaşık十分之三的人表示他们有负面的看法。",
+    "raw_output": "Yaklaşık十分之三的人表示他们有负面的看法。",
+    "elapsed_ms": 1414
+  },
+  {
+    "idx": 143,
+    "en": "Barış Arduç, the most spoken about male actor in recent times, was named Inspiring Man of 2015 on the night that successful women were awarded.",
+    "ref_tr": "Başarılı kadınların ödüllendirildiği gecede, son dönemin en çok konuşulan erkek oyuncusu Barış Arduç'a 2015'in İlham Veren Erkeği unvanı verildi.",
+    "hyp_tr": "Barış Arduç, yakın zamanlarda en çok konuşulan erkek oyuncu, başarılı kadınlar ödülü alırken 2015 Yükseliş Adamı adını aldı.",
+    "raw_output": "Barış Arduç, yakın zamanlarda en çok konuşulan erkek oyuncu, başarılı kadınlar ödülü alırken 2015 Yükseliş Adamı adını aldı.",
+    "elapsed_ms": 3756
+  },
+  {
+    "idx": 144,
+    "en": "Failure to lose weight when fat and failure to gain weight when slim are cured with the same technique.",
+    "ref_tr": "Şişmanlıkta kilo verememekle zayıflıkta kilo alamamak aynı teknikle tedavi ediliyor.",
+    "hyp_tr": "Zayif olduğunda kilo verme ve normal olduğunda kilo almayı sağlama sorunları aynı teknik ile iyileşir.",
+    "raw_output": "Zayif olduğunda kilo verme ve normal olduğunda kilo almayı sağlama sorunları aynı teknik ile iyileşir.",
+    "elapsed_ms": 2347
+  },
+  {
+    "idx": 145,
+    "en": "Johnson said: \"I don't see why a regressive tax should fund programmes that could be funded without subsidy.",
+    "ref_tr": "Johnson şöyle dedi: \"Yardım olmaksızın fonlanabilecek programların neden azalan oranlı bir vergi ile fonlanması gerektiğini anlamıyorum.",
+    "hyp_tr": "Johnson dedi: \"Regresif verginin neden programları sübсидiyan olmadan finanse edilebilecek alanlar finanse etmesi gerektiğini görmezden geliyor.\"",
+    "raw_output": "Johnson dedi: \"Regresif verginin neden programları sübсидiyan olmadan finanse edilebilecek alanlar finanse etmesi gerektiğini görmezden geliyor.\"",
+    "elapsed_ms": 3584
+  },
+  {
+    "idx": 146,
+    "en": "It was stated that between 2010-2015 Protopopov had one part of the concrete laid on the highway removed by using his position, sold it and made 80 thousand dollars (243 thousand TL) by doing this.",
+    "ref_tr": "Protopopov'un 2010-2015 arasında, pozisyonunu kullanarak otoyola döşenen betonun bir kısmını yerinden kaldırtıp sattığı bu yöntemle 80 bin dolar (243 bin TL) kazanç elde ettiği açıklandı.",
+    "hyp_tr": "Protopopov'un 2010-2015 yılları arasında pozisyonundan faydalanarak yüksekways'te betonın bir kısmını kaldırıp satarak 80 bin dolar (243 bin TL) kazandığını belirtildi.",
+    "raw_output": "Protopopov'un 2010-2015 yılları arasında pozisyonundan faydalanarak yüksekways'te betonın bir kısmını kaldırıp satarak 80 bin dolar (243 bin TL) kazandığını belirtildi.",
+    "elapsed_ms": 5532
+  },
+  {
+    "idx": 147,
+    "en": "Gyorgy Bakondi, homeland security adviser to Orban, said authorities caught 45 people trying to cross at the border and 15 deeper in the country.",
+    "ref_tr": "Orban'ın yurtiçi güvenlik danışmanı Gyorgy Bakondi, yetkililerin sınırı aşmaya çalışan 45 kişi ile sınırı aşıp ülkeye girmiş 15 kişiyi yakaladığını belirtti.",
+    "hyp_tr": "Orban'ın ülkesel güvenlik danışmanı Gyorgy Bakondi, sınırında 45 kişiyi yakaladığını ve ülkeyi daha derin kısımlarda 15 kişiyi tutukladığını söyledi.",
+    "raw_output": "Orban'ın ülkesel güvenlik danışmanı Gyorgy Bakondi, sınırında 45 kişiyi yakaladığını ve ülkeyi daha derin kısımlarda 15 kişiyi tutukladığını söyledi.",
+    "elapsed_ms": 4783
+  },
+  {
+    "idx": 148,
+    "en": "Away from the squad, England look to have made a couple of shrewd additions to their coaching staff.",
+    "ref_tr": "Ekipten uzakta, İngiltere kendi antrenör ekibine birkaç kurnaz eklenti yapmış gibi görünüyor.",
+    "hyp_tr": "Squad'a在外的英格兰队似乎在教练组中做出了几项精明的补充。",
+    "raw_output": "Squad'a在外的英格兰队似乎在教练组中做出了几项精明的补充。  \nTurkish: Squad'a dışında, İngiltere'nin birkaç malzemeli trening ekibi üyelerine eklediğini görüyormış.",
+    "elapsed_ms": 4620
+  },
+  {
+    "idx": 149,
+    "en": "Sarah Mackay and Sam Wood have shared an easy rapport since day one.",
+    "ref_tr": "Sarah Mackay ve Sam Wood ilk günden beri oldukça yakınlar.",
+    "hyp_tr": "Sarah Mackay ve Sam Wood, günkü ilk anda başta kolay bir rapor paylaştı.",
+    "raw_output": "Sarah Mackay ve Sam Wood, günkü ilk anda başta kolay bir rapor paylaştı.",
+    "elapsed_ms": 2143
+  },
+  {
+    "idx": 150,
+    "en": "126 people taken hostage were rescued during the operation which was carried out after the gun attack.",
+    "ref_tr": "Silahlı saldırı sonrası yapılan operasyonda rehin alınan 126 kişi kurtarıldı.",
+    "hyp_tr": "Operasyonda silah saldırısı sonrası gerçekleştirilen operasyon sırasında 126 rehine kurtuldu.",
+    "raw_output": "Operasyonda silah saldırısı sonrası gerçekleştirilen operasyon sırasında 126 rehine kurtuldu.",
+    "elapsed_ms": 2471
+  },
+  {
+    "idx": 151,
+    "en": "He was detained many times because of his political opinions and lived most of his adult life in jail or exile.",
+    "ref_tr": "Siyasi düşünceleri yüzünden defalarca tutuklanmış ve yetişkin yaşamının büyük bölümünü hapiste ya da sürgünde geçirmiştir.",
+    "hyp_tr": "Politik görüşleri nedeniyle birden fazla kez tutuklanarak, büyük bir kısmının yetişkin hayatının cezaevinde veya exilede geçti.",
+    "raw_output": "Politik görüşleri nedeniyle birden fazla kez tutuklanarak, büyük bir kısmının yetişkin hayatının cezaevinde veya exilede geçti.",
+    "elapsed_ms": 3231
+  },
+  {
+    "idx": 152,
+    "en": "Republican voters nationwide continue to back Trump in large numbers, climbing from 23% support in the last CBS poll, conducted before the Fox News debate last month, to 27% in the poll out Tuesday.",
+    "ref_tr": "Ülke çapındaki Cumhuriyetçi seçmenler Trump'ı büyük sayılarda desteklemeye devam ediyorlar, geçen ay Fox News'ta gerçekleşen tartışmadan önce yapılan son CBS anketinde %23 olan desteğin, Salı günü açıklanan ankette %27'ye tırmanıyor.",
+    "hyp_tr": "Milli olarakREPUBLICAN seçmenler, Fox News tartışmasından bir ay önce yapılan son CBS anketi ile karşılaştırıldığında, %23 destekten %27'e yükseldi ve Trump'a büyük sayılarla destek veriyor.",
+    "raw_output": "Milli olarakREPUBLICAN seçmenler, Fox News tartışmasından bir ay önce yapılan son CBS anketi ile karşılaştırıldığında, %23 destekten %27'e yükseldi ve Trump'a büyük sayılarla destek veriyor.",
+    "elapsed_ms": 4478
+  },
+  {
+    "idx": 153,
+    "en": "The exhibition, called \"A Tale of Love\", is open until January 31.",
+    "ref_tr": "\"Bir Aşk Masalı\" adlı sergi, 31 Ocak'a kadar açık.",
+    "hyp_tr": "\"Seyir, sevgi anlatısı\" olarak adlandırılan sergi 31 Ocak'a kadar açık kalacak.",
+    "raw_output": "\"Seyir, sevgi anlatısı\" olarak adlandırılan sergi 31 Ocak'a kadar açık kalacak.",
+    "elapsed_ms": 2445
+  },
+  {
+    "idx": 154,
+    "en": "He did break a racquet when he lost when he cramped in the US, but he's not the first player to break a racquet out of frustration with himself, and I know Thanasi well enough to know he wouldn't be proud of that.",
+    "ref_tr": "ABD'de önü kapandığında ve kaybettiğinde raketini kırdı ama kendinden hayal kırıklığı duyduğu için raket kıran ilk oyuncu o değil ve biliyorum ki Thanasi de bundan gurur duymaması gerektiğini yeterince farkındadır.",
+    "hyp_tr": "Amerika'da kas *)((ken kaybettiğinde raquetini kırdı, ancak kendiyle olan kırgınlığıyla raquetini kıran ilk oyuncu değil, ve onunla iyi tanıdığım için oyununun ardından bu tür bir şeyi yapmaz olduğuna eminim.",
+    "raw_output": "Amerika'da kas *)((ken kaybettiğinde raquetini kırdı, ancak kendiyle olan kırgınlığıyla raquetini kıran ilk oyuncu değil, ve onunla iyi tanıdığım için oyununun ardından bu tür bir şeyi yapmaz olduğuna eminim.",
+    "elapsed_ms": 6507
+  },
+  {
+    "idx": 155,
+    "en": "Sheriff Alistair Carmichael deferred sentence until October for social work background reports.",
+    "ref_tr": "Şerif Alistair Carmichael davayı sosyal geçmiş çalışması raporunun verileceği Ekim ayına erteledi.",
+    "hyp_tr": "Sheriff Alistair Carmichael, hukuki raporlar için mahkûmluğunu Ekim'a kadar erteledi.",
+    "raw_output": "Sheriff Alistair Carmichael, hukuki raporlar için mahkûmluğunu Ekim'a kadar erteledi.",
+    "elapsed_ms": 2856
+  },
+  {
+    "idx": 156,
+    "en": "\"The mortality data take a long time to show up,\" said Dr. Robin Blackstone, a weight loss surgery expert who wrote an editorial on the new study in JAMA Surgery.",
+    "ref_tr": "JAMA ameliyatı üzerine yürütülen yeni çalışmada makale yazmış olan ve obezite ameliyatı konusunda uzman Dr. Robin Blackstone'a göre \"ölüm oranlarının kendini belli etmesi uzun zaman alır.\"",
+    "hyp_tr": "\"Ölüm oranları verilerinin ortaya çıkması uzun zaman alıyor,\" dedi Dr. Robin Blackstone, bir ağızdan beslenme operatoru ve yeni araştırmanın bir.editoriyal'ını JAMA Surgery'de yazan bir uzmana.",
+    "raw_output": "\"Ölüm oranları verilerinin ortaya çıkması uzun zaman alıyor,\" dedi Dr. Robin Blackstone, bir ağızdan beslenme operatoru ve yeni araştırmanın bir.editoriyal'ını JAMA Surgery'de yazan bir uzmana.",
+    "elapsed_ms": 4973
+  },
+  {
+    "idx": 157,
+    "en": "Angel Di Maria scored on his Champions League debut to help PSG ease past Swedish side Malmo on Tuesday.",
+    "ref_tr": "Angel Di Maria, Şampiyonlar Ligi başlangıcında Salı günü İsveç takımı Malmö'ye attığı golle PSG'nin rakibini geçmesini kolaylaştırdı.",
+    "hyp_tr": "Angel Di Maria, PSG'in Salgınlar Maçları ilk maçında gol atmış ve Salgınlar, Torsdag Swedeni'nin Malmo takımıyla kolaylıkla galip gelmiştir.",
+    "raw_output": "Angel Di Maria, PSG'in Salgınlar Maçları ilk maçında gol atmış ve Salgınlar, Torsdag Swedeni'nin Malmo takımıyla kolaylıkla galip gelmiştir.",
+    "elapsed_ms": 5468
+  },
+  {
+    "idx": 158,
+    "en": "Synergy projects have already started to produce results.",
+    "ref_tr": "Sinerji çalışmaları ise sonuçlarını vermeye başladı bile.",
+    "hyp_tr": "Synergisi projeleri zaten sonuçlar üretmeye başlamıştır.",
+    "raw_output": "Synergisi projeleri zaten sonuçlar üretmeye başlamıştır.",
+    "elapsed_ms": 2153
+  },
+  {
+    "idx": 159,
+    "en": "Such decisions are never taken lightly.",
+    "ref_tr": "Bu gibi kararlar hiçbir zaman kolayca alınmaz.",
+    "hyp_tr": "Böyle kararlar asla kolay olmaz.",
+    "raw_output": "Böyle kararlar asla kolay olmaz.",
+    "elapsed_ms": 1204
+  },
+  {
+    "idx": 160,
+    "en": "Having undergone an angiography in a private hospital in the Çayırova district, Kocaeli, the General President of MHP, Devlet Bahçeli, was reported to be taking a rest today.",
+    "ref_tr": "Kocaeli'nin Çayırova İlçesi'nde bulunan özel bir hastanede anjiyo olan MHP Genel Başkanı Devlet Bahçeli'nin bugün istirahat edeceği bildirildi.",
+    "hyp_tr": "Çayırova ilçesindeki özel bir hastanede arteriografya geçiren MHP Genel Başkanı Devlet Bahçeli, bugün dinlenmek üzere rapor edildi.",
+    "raw_output": "Çayırova ilçesindeki özel bir hastanede arteriografya geçiren MHP Genel Başkanı Devlet Bahçeli, bugün dinlenmek üzere rapor edildi.",
+    "elapsed_ms": 3991
+  },
+  {
+    "idx": 161,
+    "en": "I suppose that no one wants to say, \"we will look forward to our next match\", a conventional expression used by the coach or players of a losing football team.",
+    "ref_tr": "Sanırım mağlup olmuş bir futbol takımı hocası ya da oyuncularının kullandığı klasik bir yorum olan \"artık önümüzdeki maçlara bakacağız\" demeyi kimse istemez.",
+    "hyp_tr": "Maalesef kaybetmiş bir futbol takımı veya teknik direktör tarafından kullanılan bir konvansiyonel ifade olarak \"sonraki maçımıza bekleyeceğiz\" ifadesini söylemek istemeziz sanırım.",
+    "raw_output": "Maalesef kaybetmiş bir futbol takımı veya teknik direktör tarafından kullanılan bir konvansiyonel ifade olarak \"sonraki maçımıza bekleyeceğiz\" ifadesini söylemek istemeziz sanırım.",
+    "elapsed_ms": 6054
+  },
+  {
+    "idx": 162,
+    "en": "The average BMI among those who had surgery fell from 31 to 24.5 by the end of their fifth year in the study.",
+    "ref_tr": "Araştırmanın beşinci yılının sonlarından itibaren ameliyat olanların ortalama BMI 31'den 24,5'e gerilemiştir.",
+    "hyp_tr": "Araştırmadaki beklenti sonunda bu grupta orta ağırlık indeksi (BMI), 31'den 24,5'e düştü.",
+    "raw_output": "Araştırmadaki beklenti sonunda bu grupta orta ağırlık indeksi (BMI), 31'den 24,5'e düştü.",
+    "elapsed_ms": 4157
+  },
+  {
+    "idx": 163,
+    "en": "The first half-hour (5pm to 5.30pm) of the new quiz show hosted by Andrew O'Keefe averaged 446,000 viewers.",
+    "ref_tr": "Andrew O'Keefe'nin konuk ettiği yeni bilgi yarışmasının ilk yarım saati (17:00-17:30) ortalama 446.000 izleyiciye ulaştı.",
+    "hyp_tr": "Yeni soru cevap gösterisinde Andrew O'Keefe'in sunuculuğu altındaki ilk yarım saat (17.00 ile 17.30 arası) 446,000 televizyon izleyiciya ulaştı.",
+    "raw_output": "Yeni soru cevap gösterisinde Andrew O'Keefe'in sunuculuğu altındaki ilk yarım saat (17.00 ile 17.30 arası) 446,000 televizyon izleyiciya ulaştı.",
+    "elapsed_ms": 6701
+  },
+  {
+    "idx": 164,
+    "en": "In 2001, he battled leukemia, and in 2009, he lost long-time partner, Farrah Fawcett, to cancer.",
+    "ref_tr": "2001'de lösemiyle mücadele etti, 2009'da ise hayat arkadaşı Farrah Fawcett'i kansere kurban verdi.",
+    "hyp_tr": "2001'de leukelema ile mücadele etti ve 2009'da zamanlı ortağı Farrah Fawcett'i kansero kaybedti.",
+    "raw_output": "2001'de leukelema ile mücadele etti ve 2009'da zamanlı ortağı Farrah Fawcett'i kansero kaybedti.",
+    "elapsed_ms": 3695
+  },
+  {
+    "idx": 165,
+    "en": "The old adage of \"getting on with it\" is strong, as is the sense that it will be perceived as weak to open up about problems.\"",
+    "ref_tr": "\"Geçinip gitmek\" gibi bir duygu çok güçlü, ve başkalarına açılmanın da bir zayıflık göstergesi olduğu fikri de öyle.\"",
+    "hyp_tr": "Eski deyim olan \"ileri gitmek\" güçlü bir durumda ve sorunları açığa çıkarmak konusunda zayıf görüneceği hissi da güçlüdür.",
+    "raw_output": "Eski deyim olan \"ileri gitmek\" güçlü bir durumda ve sorunları açığa çıkarmak konusunda zayıf görüneceği hissi da güçlüdür.",
+    "elapsed_ms": 3122
+  },
+  {
+    "idx": 166,
+    "en": "It was announced that the jackpot was divided in three large payments.",
+    "ref_tr": "Büyük ikramiyenin üçe bölündüğü açıklanmıştı.",
+    "hyp_tr": "Jackpot, üç büyük ödeme olarak bölünmesi duyuruldu.",
+    "raw_output": "Jackpot, üç büyük ödeme olarak bölünmesi duyuruldu.",
+    "elapsed_ms": 2263
+  },
+  {
+    "idx": 167,
+    "en": "He said he was sick in the head when he was drinking and said he wants to view rape and murder images.",
+    "ref_tr": "İçtiği zaman hastalıklı fikirlere kapıldığını ve tecavüz ve cinayet görüntüleri izlemek istediğini söyledi.",
+    "hyp_tr": "O, içeırken aptallığını duyurdu ve zulüm ve cinayet resimlerini görmek isteyeceğini söyledi.",
+    "raw_output": "O, içeırken aptallığını duyurdu ve zulüm ve cinayet resimlerini görmek isteyeceğini söyledi.",
+    "elapsed_ms": 2706
+  },
+  {
+    "idx": 168,
+    "en": "For the first time we are approaching a situation where a major central bank might be able to get out of the zero bar and start a process of normalization of interest rates,\" said Angel Ubide, senior fellow at the Peterson Institute for International Economics.",
+    "ref_tr": "Peterson Uluslararası Ekonomi Enstitüsü'nden kıdemli araştırmacı Angel Ubide \"İlk kez, büyük bir merkez bankasının sıfır noktasından çıkıp faiz oranlarının normalleştirilmesi sürecine başladığına şahit olacağız\" dedi.",
+    "hyp_tr": "\"Önceden hiç olmamış bir duruma ulaştık: büyük bir merkez bankası sıfır barajı atlatabilir ve faiz oranlarının normalleştirilmesi sürecini başlatabilir,\" dedi Peterson Uluslararası Ekonomi Enstitüsü'nde uzman olan Angel Ubide.",
+    "raw_output": "\"Önceden hiç olmamış bir duruma ulaştık: büyük bir merkez bankası sıfır barajı atlatabilir ve faiz oranlarının normalleştirilmesi sürecini başlatabilir,\" dedi Peterson Uluslararası Ekonomi Enstitüsü'nde uzman olan Angel Ubide.",
+    "elapsed_ms": 5973
+  },
+  {
+    "idx": 169,
+    "en": "I have gallstones, I have stomach ache when I get up every morning and after meals; and I visit the toilet 2 times or more everyday.",
+    "ref_tr": "Benim safra kesemde taş var ve her sabah kalktığımda, yemeklerden sonra karın ağrısıyla birlikte günde 2 ya da daha fazla kere tuvalete çıkıyorum.",
+    "hyp_tr": "Gall@store, her sabah ve yemeklerden sonra kalprenme olmaya devam ediyorum ve günlük olarak iki kez veya daha fazla defa tuvalet gidiyorum.",
+    "raw_output": "Gall@store, her sabah ve yemeklerden sonra kalprenme olmaya devam ediyorum ve günlük olarak iki kez veya daha fazla defa tuvalet gidiyorum.",
+    "elapsed_ms": 4061
+  },
+  {
+    "idx": 170,
+    "en": "He said little of the BBC's output was now formally classified as education - he said it was 1% of its TV output and 0.1% on radio - and it should take a lead from public service broadcasters in Australia and Canada and change it to \"inform, enlighten and entertain.\"",
+    "ref_tr": "BBC'nin çıkışının birazının artık resmen eğitim olarak sınıflandırıldığını - bunun TV çıkışının %1'i ve radyonun %0,1'i olduğunu söyledi - ve Avustralya ve Kanada'daki kamu hizmeti yayınlarının buna ön ayak olması gerektiğini ve bunun \"bilgilendirme, aydınlatma ve eğitme\" olarak değiştirilmesi gerektiğini söyledi.",
+    "hyp_tr": "O, BBC'nin çıktısının çok azı artık resmi olarak eğitim olarak sınıflandırıldığını - 1% televizyon çıktısı ve 0,1% radyo çıktısı - dedi ve bunu Avustralya ve Kanada kamu hizmeti yayın kuruluşlarından öğrenmelip, \"bilgilendirebilir, bilgi verici olabilir ve eğlenceli olabilir\" olarak değiştirmesi gerektiğini söyledi.",
+    "raw_output": "O, BBC'nin çıktısının çok azı artık resmi olarak eğitim olarak sınıflandırıldığını - 1% televizyon çıktısı ve 0,1% radyo çıktısı - dedi ve bunu Avustralya ve Kanada kamu hizmeti yayın kuruluşlarından öğrenmelip, \"bilgilendirebilir, bilgi verici olabilir ve eğlenceli olabilir\" olarak değiştirmesi gerektiğini söyledi.",
+    "elapsed_ms": 8198
+  },
+  {
+    "idx": 171,
+    "en": "Marking is done with a maximum of 700 points.",
+    "ref_tr": "Puanlama 700 tam puan üzerinden yapılır.",
+    "hyp_tr": "Marking doneu ile bir maksimum 700 puanla yapılır.",
+    "raw_output": "Marking doneu ile bir maksimum 700 puanla yapılır.",
+    "elapsed_ms": 1576
+  },
+  {
+    "idx": 172,
+    "en": "Reporting By Yasmeen Abutaleb; Editing by Christian Plumb",
+    "ref_tr": "Bildiren Yasmeen Abutaleb; Düzenleyen Christian Plumb",
+    "hyp_tr": "Raporla Yasmeen Abutaleb tarafından; Düzenleme Christian Plumb tarafından",
+    "raw_output": "Raporla Yasmeen Abutaleb tarafından; Düzenleme Christian Plumb tarafından",
+    "elapsed_ms": 1576
+  },
+  {
+    "idx": 173,
+    "en": "The woman searches for a funny story that she has always forgotten a part of.",
+    "ref_tr": "Kadın hep en önemli yerini unuttuğu komik bir öyküyü arar.",
+    "hyp_tr": "Kadın, her zaman unuttuğu bir parçasının var olan eğlenceli bir hikaye arar.",
+    "raw_output": "Kadın, her zaman unuttuğu bir parçasının var olan eğlenceli bir hikaye arar.",
+    "elapsed_ms": 2216
+  },
+  {
+    "idx": 174,
+    "en": "Tuesday's state of emergency in two southern regions gave authorities greater powers to deal with the crisis, allowing them to shut down roads and speed up asylum court cases.",
+    "ref_tr": "İki güney bölgesinde Salı günü verilen acil durum çağrısı, gerektiğine yolları kapatmak ve sığınmacılarla ilgili davaları hızlandırmak da dahil olmak üzere yetkililere krizle mücadele konusunda geniş yetkiler veriyor.",
+    "hyp_tr": "Salı günü iki güney bölgesindeki olağanüstü hâl, yetkililere kritik durumu eleştirel bir şekilde yönetmek için daha geniş yetkiler verdi ve yolculukları kapatma gibi eylemleri gerçekleştirmeye ve acil mülakat mahkemelerini hızlandırmaya izin verdi.",
+    "raw_output": "Salı günü iki güney bölgesindeki olağanüstü hâl, yetkililere kritik durumu eleştirel bir şekilde yönetmek için daha geniş yetkiler verdi ve yolculukları kapatma gibi eylemleri gerçekleştirmeye ve acil mülakat mahkemelerini hızlandırmaya izin verdi.",
+    "elapsed_ms": 6401
+  },
+  {
+    "idx": 175,
+    "en": "If that wasn't suspicious enough, Cameron's submitted text reads in part like a plot summary of the Lorax film provided on the Internet Movie Database website, which begins: \"In the walled city of Thneed-Ville, where everything is artificial and even the air is a commodity, a boy named Ted hopes to win the heart of his dream girl, Audrey.\"",
+    "ref_tr": "Bu size yeterince şüpheli gelmediyse eğer, Cameron'un ele aldığı metin bir yönüyle İnternet Film Arşivinde The Lora filminin kısa özet metniyle çok benzerlik gösteriyor, ki şöyle başlıyor: \"Her şeyin yapay ve havanın bile bir meta olduğu duvarlarla örülü şehir Thneed-Ville'de, Ted adında bir çocuk hayalindeki kız Audrey'nin kalbini kazanmak istemektedir.\"",
+    "hyp_tr": "Eğer bu bile şüpheli olmamalıysa, Cameron'in sunulan metin, internet movielabase sitesinde提供的 Lorax filminin özeti gibi görünüyor ve buradaki metin şu şekilde başlıyor: \"Thneed-Ville'nin çevrili şehrinde, burada her şey sanatsal ve hatta havalar bile malzeme olarak sayılıyorsa, bir çocukun adı Ted ve hayal kırıklığına uğramış bir kız arkadaşının kalbini kazanmak istiyor.\"",
+    "raw_output": "Eğer bu bile şüpheli olmamalıysa, Cameron'in sunulan metin, internet movielabase sitesinde提供的 Lorax filminin özeti gibi görünüyor ve buradaki metin şu şekilde başlıyor: \"Thneed-Ville'nin çevrili şehrinde, burada her şey sanatsal ve hatta havalar bile malzeme olarak sayılıyorsa, bir çocukun adı Ted ve hayal kırıklığına uğramış bir kız arkadaşının kalbini kazanmak istiyor.\"",
+    "elapsed_ms": 9211
+  },
+  {
+    "idx": 176,
+    "en": "The winning numbers were determined as 1, 7, 10, 14, 20 and 27 in the 430th week Super Lottery draw.",
+    "ref_tr": "Süper Loto 430. hafta çekilişinde kazandıran numaralar; 1, 7, 10, 14, 20 ve 27 olarak belirlendi.",
+    "hyp_tr": "430. hafta Super Loj nowrap oyununda kazanan numaralar 1, 7, 10, 14, 20 ve 27 olarak belirlendi.",
+    "raw_output": "430. hafta Super Loj nowrap oyununda kazanan numaralar 1, 7, 10, 14, 20 ve 27 olarak belirlendi.",
+    "elapsed_ms": 3864
+  },
+  {
+    "idx": 177,
+    "en": "There are many dead and wounded",
+    "ref_tr": "Çok sayıda ölü ve yaralı var",
+    "hyp_tr": "Çoğu kişi öldü ve yaralandı",
+    "raw_output": "Çoğu kişi öldü ve yaralandı",
+    "elapsed_ms": 1059
+  },
+  {
+    "idx": 178,
+    "en": "But no matter how some Republicans are trying to drag Donald Trump down from atop the polls, it hasn't worked (yet).",
+    "ref_tr": "Cumhuriyetçilerin bazıları Donald Trump'u anketlerde aşağıya çekmeye çalışsa da bu (henüz) işe yaramadı.",
+    "hyp_tr": "Ancak bazı Milletvekillerinin Donald Trump'u seçmenler sıralarının en üstünden indirme çabalarına rağmen, hala işe yaramadı (hala).",
+    "raw_output": "Ancak bazı Milletvekillerinin Donald Trump'u seçmenler sıralarının en üstünden indirme çabalarına rağmen, hala işe yaramadı (hala).",
+    "elapsed_ms": 4400
+  },
+  {
+    "idx": 179,
+    "en": "\"It would be a surprise if the Fed hiked rates at this point in time,\" he said.",
+    "ref_tr": "\"Fed'in şu anda oranları arttırması şaşırtıcı olurdu\" dedi.",
+    "hyp_tr": "Bu noktada Federal Reserve'in vergi zammı yapması şaşırtıcı olurdu, diye dedi.",
+    "raw_output": "Bu noktada Federal Reserve'in vergi zammı yapması şaşırtıcı olurdu, diye dedi.",
+    "elapsed_ms": 3253
+  },
+  {
+    "idx": 180,
+    "en": "Another refugee baby was named after \"Angela Merkel\", the Chancellor of Germany, who was criticised occasionally because of her policies towards refugees.",
+    "ref_tr": "Mültecilere yönelik politikaları nedeniyle zaman zaman eleştirilen Almanya Başbakanı Angela Merkel'in ismi bir mülteci bebeğe daha verildi.",
+    "hyp_tr": "Bir başka göçmen bebek, Almanya'nın Başbakanı Angela Merkel'e takdim edilen \"Angela Merkel\" adını aldı, Başbakanın göçmenlere karşı politikalarından nihayetinde eleştirilmesi nedeniyle.",
+    "raw_output": "Bir başka göçmen bebek, Almanya'nın Başbakanı Angela Merkel'e takdim edilen \"Angela Merkel\" adını aldı, Başbakanın göçmenlere karşı politikalarından nihayetinde eleştirilmesi nedeniyle.",
+    "elapsed_ms": 6748
+  },
+  {
+    "idx": 181,
+    "en": "It was learned that baby Angela Merkel was born on December 27.",
+    "ref_tr": "Bebek Angela Merkel'in 27 Aralık'ta doğduğu öğrenildi.",
+    "hyp_tr": "Angela Merkel'in bebek halindeki doğum tarihi 27 Aralık olarak öğrendi.",
+    "raw_output": "Angela Merkel'in bebek halindeki doğum tarihi 27 Aralık olarak öğrendi.",
+    "elapsed_ms": 1963
+  },
+  {
+    "idx": 182,
+    "en": "Murat Ülker sold a share in SAF Real Estate Investment Trust",
+    "ref_tr": "Murat Ülker SAF GYO'da hisse sattı",
+    "hyp_tr": "Murat Ülker SAF Reaal Estate Investment Trust'in bir hissesini sattı.",
+    "raw_output": "Murat Ülker SAF Reaal Estate Investment Trust'in bir hissesini sattı.",
+    "elapsed_ms": 1964
+  },
+  {
+    "idx": 183,
+    "en": "Approaching the situation with her naive and sincere style, \"Meltem\" cannot help but sing when she sees a crowd.",
+    "ref_tr": "Duruma kendine has naif ve samimi tarzıyla yaklaşan 'Meltem', aşağıdaki kalabalığı görünce şarkı söylemekten kendini alamıyor.",
+    "hyp_tr": "İnşaatı-naif ve asıl olan tarzıyla yaklaştığı için \"Meltem\", kitle fark etmeden söyleyecek kadar heyecanlanmış olur.",
+    "raw_output": "İnşaatı-naif ve asıl olan tarzıyla yaklaştığı için \"Meltem\", kitle fark etmeden söyleyecek kadar heyecanlanmış olur.",
+    "elapsed_ms": 3303
+  },
+  {
+    "idx": 184,
+    "en": "Full disclosure: GOP voters haven't had the clearest crystal ball in the past.",
+    "ref_tr": "Tam ifşaat: Geçmişte, GOP seçmenlerinin kristal küresi pek net değildi.",
+    "hyp_tr": "Tam bilgilendirme: Ülkeliçi oyuncaklar geçmişte en net kristal gölgeye sahip olmadı.",
+    "raw_output": "Tam bilgilendirme: Ülkeliçi oyuncaklar geçmişte en net kristal gölgeye sahip olmadı.",
+    "elapsed_ms": 2724
+  },
+  {
+    "idx": 185,
+    "en": "The rationale for selecting the members of the panel is not provided, but they include several known e-cigarette champions, some of whom also declare industry funding in the paper.",
+    "ref_tr": "Panel üyelerinin nasıl seçildiğinin bilgisi verilmedi ama bunlar arasında bazılarının makalede endüstri fonunu bildirdiği e-sigaranın bilinen bazı devleri dahil.",
+    "hyp_tr": "Panelden üyeleri seçme nedenleri verilmedi, ancak bu listede birkaç bilinen e-sigara şampiyonu bulunmaktadır ve bazıları aynı zamanda makalede endüstri finansmanını ilan etmektedir.",
+    "raw_output": "Panelden üyeleri seçme nedenleri verilmedi, ancak bu listede birkaç bilinen e-sigara şampiyonu bulunmaktadır ve bazıları aynı zamanda makalede endüstri finansmanını ilan etmektedir.",
+    "elapsed_ms": 4710
+  },
+  {
+    "idx": 186,
+    "en": "It is stated that Kılıçdaroğlu may refer to another narrow list in addition to the 100 person-key list of the party council.",
+    "ref_tr": "Kılıçdaroğlu'nun 100 kişilik PM anahtar listesinin yanı sıra bir de daraltılmış başka bir listeye işaret edebileceği belirtiliyor.",
+    "hyp_tr": "Kılıçdaroğlu'nun parti kurulu'nun 100 kişilik kısa liste dışında başka bir dar listeye başvurabileceğine referandum yapıldığı bildirildi.",
+    "raw_output": "Kılıçdaroğlu'nun parti kurulu'nun 100 kişilik kısa liste dışında başka bir dar listeye başvurabileceğine referandum yapıldığı bildirildi.",
+    "elapsed_ms": 3744
+  },
+  {
+    "idx": 187,
+    "en": "He was asked about his conversations with the unknown person who sent him the images and him asking them to send more photos.",
+    "ref_tr": "Kendisine resimleri gönderen bilinmeyen kişi ile onlardan daha fazla resim göndermesini isteyen kendisi ile yapılan görüşmeler hakkında sorular soruldu.",
+    "hyp_tr": "Onun bilinmeyen kişiyle olan görüşmelerinden ve onlardan daha fazla fotoğraf göndermeyi istediklerini sordukları konusunda soruldu.",
+    "raw_output": "Onun bilinmeyen kişiyle olan görüşmelerinden ve onlardan daha fazla fotoğraf göndermeyi istediklerini sordukları konusunda soruldu.",
+    "elapsed_ms": 3590
+  },
+  {
+    "idx": 188,
+    "en": "A paedophile used an 11-year-old girl's phone to solicit child abuse images.",
+    "ref_tr": "Bir pedofil, çocuk istismar görselleri istemek için 11 yaşındaki bir kızın telefonunu kullandı.",
+    "hyp_tr": "Bir istismara çeken kullanmış, 11 yaşındaki kızın telefonunu istismar resimleri için kullanmak üzere talep etti.",
+    "raw_output": "Bir istismara çeken kullanmış, 11 yaşındaki kızın telefonunu istismar resimleri için kullanmak üzere talep etti.",
+    "elapsed_ms": 3026
+  },
+  {
+    "idx": 189,
+    "en": "MINNEAPOLIS -- The second half the season hasn't been a lot of fun for the Detroit Tigers.",
+    "ref_tr": "MINNEAPOLIS -- Sezonun ikinci yarısı Detroit Tigers için çok da keyifli geçmedi.",
+    "hyp_tr": "MINNEAPOLIS -- Sezonun ikinci yarısı Detroit Tigers için çok fazla eğlenceli olmamış.",
+    "raw_output": "MINNEAPOLIS -- Sezonun ikinci yarısı Detroit Tigers için çok fazla eğlenceli olmamış.",
+    "elapsed_ms": 3792
+  },
+  {
+    "idx": 190,
+    "en": "Adam Lyth was clearly at risk of England omission but it's still tough",
+    "ref_tr": "Adam Lyth açık bir şekilde İngiltere'nin çıkarma riski altındaydı ama hâlâ sapasağlam",
+    "hyp_tr": "Adam Lyth'in İngiltere'den ihraç olmasının tehlikeye düştüğü açık clear, ancak hala zor oldu.",
+    "raw_output": "Adam Lyth'in İngiltere'den ihraç olmasının tehlikeye düştüğü açık clear, ancak hala zor oldu.",
+    "elapsed_ms": 4353
+  },
+  {
+    "idx": 191,
+    "en": "Earnings per share amounted to $2.42, short of the $2.44 per share average forecast of 12 analysts surveyed by Zacks Investment Research.",
+    "ref_tr": "Hisse başına kazanç, Zacks Yatırım Araştırma tarafından görüşülen 12 analistin tahminlerinin 2,44 $ gerisinde kalarak 2,42 $ seviyesinde gerçekleşti.",
+    "hyp_tr": "Kapitalorana düşen gelir $2,42 oldu ve Zack Investment Research'in 12 analistinden oluşan bir grup tarafından yapılan ankete göre ortalamada $2,44 pay başına beklentiden az kaldı.",
+    "raw_output": "Kapitalorana düşen gelir $2,42 oldu ve Zack Investment Research'in 12 analistinden oluşan bir grup tarafından yapılan ankete göre ortalamada $2,44 pay başına beklentiden az kaldı.",
+    "elapsed_ms": 5477
+  },
+  {
+    "idx": 192,
+    "en": "Has RVL got a grow a set of balls and maybe make people outside of trainers responsible for what it is going on the industry?",
+    "ref_tr": "RVL'nin bir dizi topları var ve belki de çalıştırıcılar dışındaki kimseleri endüstride neler olup bittiğinden sorumlu hale getirmek mi istiyor?",
+    "hyp_tr": "RVL'in bir dizi baygın büyümesi ve olası olarak ayakkabı dışındaki kişilerin sektörde发生的事件与提供的翻译任务不符，因此我没有进行任何中文到土耳其语的翻译。请提供需要翻译的英文文本，我将为您翻译成土耳其语。",
+    "raw_output": "RVL'in bir dizi baygın büyümesi ve olası olarak ayakkabı dışındaki kişilerin sektörde发生的事件与提供的翻译任务不符，因此我没有进行任何中文到土耳其语的翻译。请提供需要翻译的英文文本，我将为您翻译成土耳其语。",
+    "elapsed_ms": 5888
+  },
+  {
+    "idx": 193,
+    "en": "The Black Friday phenomenon, which has been imported from America, is being cited as one of the reasons behind the slowing sales.",
+    "ref_tr": "Amerika'dan alınmış bir kavram olan Kara Cuma fenomeni, satışların yavaşlamasındaki nedenlerden biri olarak gösteriliyor.",
+    "hyp_tr": "Amerika'danImporteredilenKaraPazarfenomenininsatışlarınazalmayaettirdiğisebeplerdenbiriolarakçağırılmasi.",
+    "raw_output": "Amerika'danImporteredilenKaraPazarfenomenininsatışlarınazalmayaettirdiğisebeplerdenbiriolarakçağırılmasi.",
+    "elapsed_ms": 3577
+  },
+  {
+    "idx": 194,
+    "en": "The U.S. President and First Lady Michelle Obama will also host Xi and his wife Peng Liyuan at a state dinner that evening, after the two leaders have engaged in bilateral talks.",
+    "ref_tr": "İki devlet başkanının ikili görüşmelerinin ardından ABD Başkanı ve First Lady Michelle Obama, Xi ile eşi Peng Liyuan'ın şerefine bir akşam yemeği verecekler.",
+    "hyp_tr": "Amerika Birleşik Devletleri Başkanı ve Evladı Michelle Obama o günün devlet akşam yemeğinde Xi ve eşinin Peng Liyuan'ı da evine davet edecek; iki liderin bireysel görüşmelerinden sonra.",
+    "raw_output": "Amerika Birleşik Devletleri Başkanı ve Evladı Michelle Obama o günün devlet akşam yemeğinde Xi ve eşinin Peng Liyuan'ı da evine davet edecek; iki liderin bireysel görüşmelerinden sonra.",
+    "elapsed_ms": 5184
+  },
+  {
+    "idx": 195,
+    "en": "On Monday night, the first half-hour of The Chase Australia averaged 520,000 viewers and the second half-hour a whopping 720,000.",
+    "ref_tr": "Pazartesi Gecesi Takip-Avustralya'nın ilk yarım saati ortalama 520.000 izleyiciye ulaşırken ikinci yarım saatte bu rakam 720.000'e yükseldi.",
+    "hyp_tr": "Pazartesi gece, The Chase Australia'nin ilk yarısı 520,000 izleyiciya, ikinci yarısı ise 720,000 izleyiciye ulaştı.",
+    "raw_output": "Pazartesi gece, The Chase Australia'nin ilk yarısı 520,000 izleyiciya, ikinci yarısı ise 720,000 izleyiciye ulaştı.",
+    "elapsed_ms": 5080
+  },
+  {
+    "idx": 196,
+    "en": "Moving to Adana from Ankara for work, Bergen met Halis Serbes there and married him the following year.",
+    "ref_tr": "Ankara'dan sonra iş için Adana'ya giden Bergen, burada Halis Serbes'le tanıştı ve bir yıl sonra da evlendi.",
+    "hyp_tr": "Ankara'dan iş için Adana'ya taşınarak Bergen, orada Halis Serbes'i tanıştırdı ve next year'inde onu evladi.",
+    "raw_output": "Ankara'dan iş için Adana'ya taşınarak Bergen, orada Halis Serbes'i tanıştırdı ve next year'inde onu evladi.",
+    "elapsed_ms": 4098
+  },
+  {
+    "idx": 197,
+    "en": "Guaranteeing lawyers' right to practice and nurturing professional judges and prosecutors were also discussed at a meeting.",
+    "ref_tr": "Hukukçuların pratik yapma haklarının garanti altına alınması ve profesyonel hakim ve savcıların yetiştirilmesi de toplantıda görüşüldü.",
+    "hyp_tr": "Hukukçuların haklarının korunması ve profesyonel hakimler ve savcıların yetiştirilmesi konuları bir toplantıda tartışıldı.",
+    "raw_output": "Hukukçuların haklarının korunması ve profesyonel hakimler ve savcıların yetiştirilmesi konuları bir toplantıda tartışıldı.",
+    "elapsed_ms": 3425
+  },
+  {
+    "idx": 198,
+    "en": "If the charge is too low, Apple won't let the update go ahead, since the phone dying halfway through could lead to the update breaking.",
+    "ref_tr": "Eğer şarjı çok düşükse Apple güncellemeye izin vermez, zira telefon güncellemeyi kesecek biçimde yarısında durabilir.",
+    "hyp_tr": "Eğer ücret çok düşükse, Apple telefonun ortasında devreye girerken devam etmeye izin vermeyecektir, çünkü bu güncellemenin bozulmasına yol açabilir.",
+    "raw_output": "Eğer ücret çok düşükse, Apple telefonun ortasında devreye girerken devam etmeye izin vermeyecektir, çünkü bu güncellemenin bozulmasına yol açabilir.",
+    "elapsed_ms": 4082
+  },
+  {
+    "idx": 199,
+    "en": "Charles Schwab strategists believe the hike in rates will cause yields between longer- and shorter-dated bonds to move closer together, flattening the curve.",
+    "ref_tr": "Charles Schwab strateji uzmanlarına göre faizdeki artışlar daha uzun ve daha kısa süreli tahviller arasındaki getirileri yaklaştırarak eğimi düzleştirecek.",
+    "hyp_tr": "Charles Schwab stratejileri, oranların yükseltildiğinde uzun vadeli ve kısa vadeli borçların verimleri yakınlaşarak eğimi daraltabileceğini düşünüyor.",
+    "raw_output": "Charles Schwab stratejileri, oranların yükseltildiğinde uzun vadeli ve kısa vadeli borçların verimleri yakınlaşarak eğimi daraltabileceğini düşünüyor.",
+    "elapsed_ms": 4593
+  }
+]

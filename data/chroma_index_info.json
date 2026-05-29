@@ -1,0 +1,7 @@
+{
+  "collection_name": "wmt16_en_tr",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "total_documents": 5000,
+  "similarity_metric": "cosine",
+  "top_k_default": 3
+}

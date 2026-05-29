@@ -1,0 +1,87 @@
+{
+  "dataset": "WMT16 EN-TR",
+  "source": "https://huggingface.co/datasets/wmt/wmt16",
+  "language_pair": "English → Turkish",
+  "raw_counts": {
+    "train": 205756,
+    "validation": 1001,
+    "test": 3000
+  },
+  "filtered_counts": {
+    "train": 201638,
+    "test": 2745
+  },
+  "used_for_experiment": {
+    "chroma_index": 5000,
+    "evaluation": 200
+  },
+  "filter_criteria": {
+    "min_tokens": 5,
+    "max_tokens": 100,
+    "max_length_ratio": 4.0
+  },
+  "train_stats": {
+    "total_pairs": 201638,
+    "en_avg_tokens": 21.69,
+    "en_median_tokens": 20.0,
+    "en_min_tokens": 5,
+    "en_max_tokens": 100,
+    "tr_avg_tokens": 17.9,
+    "tr_median_tokens": 17.0,
+    "tr_min_tokens": 5,
+    "tr_max_tokens": 87
+  },
+  "test_stats": {
+    "total_pairs": 2745,
+    "en_avg_tokens": 20.75,
+    "en_median_tokens": 19.0,
+    "en_min_tokens": 5,
+    "en_max_tokens": 83,
+    "tr_avg_tokens": 15.76,
+    "tr_median_tokens": 14.0,
+    "tr_min_tokens": 5,
+    "tr_max_tokens": 60
+  },
+  "example_pairs": [
+    {
+      "en": "However, analysts such as Morgan Stanley believe Aldi will snare around 5 per cent of the grocery market in these two states within 12 months of opening its first stores, taking sales from all existing players but mainly from independent retailers.",
+      "tr": "Ancak Morgan Stanley gibi analistler Aldi'nin bu iki eyalette ilk mağazalarını açtıktan sonraki 12 ay içinde market piyasasının yaklaşık %5'ini ele geçireceğine, satışları mevcut oyuncuların ama genel olarak bapımsız perakendecilerin elinden alacağına inanıyor."
+    },
+    {
+      "en": "Moreover, Aksu also showed videos recorded by her fans for the first time, therefore allowing them to share the stage with her.",
+      "tr": "Aksu ayrıca ilk kez hayranlarının önceden kaydettiği videolara sahnesinde yer vererek, onları sahnesine konuk etmiş oldu."
+    },
+    {
+      "en": "In contrast, we do not expect the gradual return of U.S. interest rates to more normal but still low levels to be the seismic shock that many seem to fear.",
+      "tr": "Aksine, ABD faiz oranlarının yavaş yavaş daha normale dönmesini beklemiyoruz, ancak hala düşük olan seviyelerin çoğunun korktuğu sismik darbe olduğu görülmekte."
+    },
+    {
+      "en": "Killed because of the attacks by cruel fate, the corpses of 3 males were left in the Hazreti Hüseyin Mosque in Şehit Harun Boy street on January 10.",
+      "tr": "10 Ocak'ta Şehit Harun Boy Mahallesi'nde Hazreti Hüseyin Camii'nde kahpe feleğin saldırıları sonucu öldürülen 3 erkek cesedi bırakıldı."
+    },
+    {
+      "en": "In addition to the love songs that touched our personal lives, Aksu performed songs about social issues related to our country and the wider world.",
+      "tr": "Kişisel hayatlarımıza dokunan aşk şarkılarının yanı sıra Aksu, ülkemizi ve dünyamızı yakından ilgilendiren toplumsal konulardaki şarkılarını seslendirdi."
+    },
+    {
+      "en": "Dressed largely in white, mourners packed the route to pay their respects as the first of the dead made their final journey to Al-Moaissem cemetery.",
+      "tr": "Çoğunlukla beyazlar içindeki kalabalık, ilk cenazeleri Mekke'deki Muaysım Mezarlığındaki son yolculuklarına uğurlamak üzere yolları kapadı."
+    },
+    {
+      "en": "He has also floated the idea of allowing other colleagues to take the floor on occasion, saying he had approached the Commons Speaker John Bercow to discuss the issue.",
+      "tr": "Hatta zaman zaman diğer meslektaşlarının da bu kürsüye çıkmaları fikrini öne sürdü ve Avam Kamarası Sözcüsü John Bercow'a bu konuyu ele almak üzere başvurduğunu da söyledi."
+    },
+    {
+      "en": "Hayne posed for a photo with fans holding an Australian flag after the game and posted it to his Instagram.",
+      "tr": "Hayne, oyundan sonra taraftarlarla bir Avustralya bayrağı tutarken çekilen pozu Instagram'da yayınladı."
+    },
+    {
+      "en": "Or, better still, if in Starbucks you see someone alone, give a smile and say hello.",
+      "tr": "Veya, daha da iyisi, Starbucks'ta yalnız birini görürseniz gülümseyin ve merhaba deyin."
+    },
+    {
+      "en": "The Tigers posted three runs in the first two innings against the veteran right-hander, who came off the disabled list before the game after missing more than a month because of lower back inflammation.",
+      "tr": "Tiger'lar sırt yanması nedeniyle bir aydan fazla zamandır sahalardan uzak kalan ve sakatlıktan yeni çıkan deneyimli sağ elli oyuncuya karşı ilk iki atışlarında üç koşu kazandılar."
+    }
+  ]
+}
