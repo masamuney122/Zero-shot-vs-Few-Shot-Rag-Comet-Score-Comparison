@@ -55,59 +55,11 @@ def build_zero_shot_prompt(source: str) -> str:
     return prompt
 
 
-# ─── Strateji 2: Few-Shot Static ─────────────────────────────────────────────
-def build_few_shot_static_prompt(
-    source: str,
-    examples: Optional[List[Dict]] = None,
-) -> str:
-    """
-    3 sabit örnek ile few-shot prompting.
-
-    Sabit örnekler, farklı domain'leri temsil edecek şekilde seçilmiştir.
-    """
-    if examples is None:
-        examples = STATIC_EXAMPLES
-
-    prompt_parts = [
-        "Translate English sentences to Turkish. Here are some examples:\n"
-    ]
-
-    for ex in examples:
-        prompt_parts.append(f"English: {ex['en']}")
-        prompt_parts.append(f"Turkish: {ex['tr']}\n")
-
-    prompt_parts.append(f"Now translate the following:")
-    prompt_parts.append(f"English: {source}")
-    prompt_parts.append(f"Turkish:")
-
-    return "\n".join(prompt_parts)
 
 
-# ─── Strateji 3: Chain-of-Thought ─────────────────────────────────────────────
-def build_cot_prompt(source: str) -> str:
-    """
-    Adım adım düşünme (CoT) ile çeviri.
-
-    Model önce cümleyi analiz eder, potansiyel zorlukları belirler,
-    sonra çeviriyi üretir. Bu strateji özellikle karmaşık veya
-    belirsiz cümleler için etkilidir.
-    """
-    prompt = (
-        f"You are a professional English-to-Turkish translator. "
-        f"Follow these steps to produce a high-quality translation:\n\n"
-        f"Step 1: Read the English sentence carefully.\n"
-        f"Step 2: Identify any complex phrases, idioms, or domain-specific terms.\n"
-        f"Step 3: Consider the grammatical structure differences between English and Turkish.\n"
-        f"Step 4: Produce a natural Turkish translation that preserves the meaning.\n\n"
-        f"English: {source}\n\n"
-        f"Step 1 - Key elements: [briefly note any challenging parts]\n"
-        f"Step 2 - Grammar notes: [note any structure adjustments needed]\n"
-        f"Final Translation: [provide only the Turkish translation here]"
-    )
-    return prompt
 
 
-# ─── Strateji 4: MAPS-Inspired ────────────────────────────────────────────────
+# ─── Strateji 2: MAPS-Inspired ────────────────────────────────────────────────
 def build_maps_prompt(source: str) -> str:
     """
     MAPS (Multi-Aspect Prompting and Selection) yaklaşımından ilham alınan strateji.
@@ -171,36 +123,6 @@ def build_rag_prompt(
     return "\n".join(prompt_parts)
 
 
-# ─── Strateji 6: RAG + MAPS ──────────────────────────────────────────────────
-def build_rag_maps_prompt(
-    source: str,
-    retrieved_examples: List[Dict],
-) -> str:
-    """
-    RAG ile MAPS'ı birleştiren hibrit strateji.
-
-    Hem semantik olarak benzer örnekleri hem de yapılandırılmış
-    analiz adımlarını bir arada kullanır.
-    """
-    prompt_parts = [
-        "You are an expert English-to-Turkish translator.\n\n",
-        "--- REFERENCE EXAMPLES (semantically similar) ---\n",
-    ]
-
-    for i, ex in enumerate(retrieved_examples, 1):
-        prompt_parts.append(f"[{i}] EN: {ex['en']}")
-        prompt_parts.append(f"    TR: {ex['tr']}\n")
-
-    prompt_parts.append(f"\n--- YOUR TASK ---\n")
-    prompt_parts.append(f"Source: \"{source}\"\n\n")
-    prompt_parts.append(f"Keywords: [key terms for translation]\n")
-    prompt_parts.append(f"Topic: [domain/subject area]\n")
-    prompt_parts.append(f"Final Translation: [Turkish translation only]")
-
-    return "".join(prompt_parts)
-
-
-# ─── Sonuç Çıkarma ────────────────────────────────────────────────────────────
 def extract_translation_from_output(
     raw_output: str,
     strategy: str,
