@@ -1,14 +1,7 @@
 """
 04_prompting_strategies.py
 ───────────────────────────
-5 farklı prompting stratejisi için prompt oluşturma fonksiyonları.
 
-Stratejiler:
-1. Zero-Shot         – Direkt çeviri talebi
-2. Few-Shot Static   – 3 sabit örnek
-3. Chain-of-Thought  – Adım adım analiz sonrası çeviri
-4. MAPS-Inspired     – Anahtar kelime + konu çıkarımı sonrası çeviri
-5. RAG Few-Shot      – ChromaDB'den dinamik örnek seçimi (05'te kullanılır)
 
 Çalıştırma (test için):
     python src/04_prompting_strategies.py
@@ -21,22 +14,6 @@ from typing import List, Dict, Optional
 sys.path.insert(0, str(Path(__file__).parent))
 from utils import logger, extract_final_translation
 
-# ─── Sabit Few-Shot Örnekleri ─────────────────────────────────────────────────
-# WMT16 eğitim setinden seçilmiş, diverse ve yüksek kaliteli örnekler
-STATIC_EXAMPLES = [
-    {
-        "en": "The government announced new economic measures yesterday.",
-        "tr": "Hükümet dün yeni ekonomik önlemler açıkladı.",
-    },
-    {
-        "en": "Scientists have discovered a new species of bird in the Amazon rainforest.",
-        "tr": "Bilim insanları Amazon yağmur ormanlarında yeni bir kuş türü keşfetti.",
-    },
-    {
-        "en": "The agreement was signed by representatives from both countries.",
-        "tr": "Anlaşma, her iki ülkeden temsilciler tarafından imzalandı.",
-    },
-]
 
 
 # ─── Strateji 1: Zero-Shot ────────────────────────────────────────────────────
